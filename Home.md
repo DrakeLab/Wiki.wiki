@@ -7,6 +7,7 @@ This wiki is currently under heavy construction. The goal is to develop a handy 
 I've copied top-level headings from the outline in the [google doc](https://docs.google.com/a/drakeresearchlab.com/document/d/1IC58rWe47eMT3ySWaSazYgBLSKmvMfzFhQcmPFV_g_E/edit?usp=sharing), which include names of assigned writers. Assigned writers should feel free to start filling in subsections with subheadings and paragraphs, possibly as new wiki pages.
 
 # Linux and High Performance Computing - Eamon
+ [SSH/FTP](SSH-FTP)
 # Software: here are tools to install and set up, we use it for x - Robbie
 # Data management - Paige
 # Data manipulation and coding conventions - Paige
