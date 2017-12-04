@@ -1,3 +1,16 @@
-Welcome to the Wiki wiki!
+Welcome to the Drake Lab Wiki!
 
 A guide to editing the wiki is [here](https://guides.github.com/features/wikis/#creating-your-wiki) and additional details are given in [these pages](https://help.github.com/categories/wiki/).
+
+This wiki is currently under heavy construction. The goal is to develop a handy guide, especially for newcomers, to the software tools and computational tactics that are useful for accomplishing work in the Drake lab.
+
+I've copied top-level headings from the outline in the [google doc](https://docs.google.com/a/drakeresearchlab.com/document/d/1IC58rWe47eMT3ySWaSazYgBLSKmvMfzFhQcmPFV_g_E/edit?usp=sharing), which include names of assigned writers. Assigned writers should feel free to start filling in subsections with subheadings and paragraphs, possibly as new wiki pages.
+
+# Linux and High Performance Computing - Eamon
+# Software: here are tools to install and set up, we use it for x - Robbie
+# Data management - Paige
+# Data manipulation and coding conventions - Paige
+# Project management - Paige
+# Data vis practices - Michelle and Eric
+# Project management - Paige
+# Writing the manuscript - Robbie and Michelle
