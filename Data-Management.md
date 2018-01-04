@@ -12,9 +12,16 @@ In the Drake Lab, we don't have a uniform way of storing data [we should perhaps
 
 ## Incrementally improving your data
 
+Some tips: 
+
+* If data are originally in Excel, save data as CSV - easier to read into R, doesn't require proprietary software 
+* If variables are not intuitive, figure out what they represent and change them to something you easily understand
+* If NA values are coded as something weird, take note and consider changing to NA so R understands
+* Name your data file as something people can easily understand `2016-05-alaska-b.csv` and save meta-data with the same name
+
+Notes on ["Tidy Data:"](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=PubMed&cmd=Search&doptcmdl=Citation&defaultField=Title+Word&term=Wickham%5Bauthor%5D+AND+Tidy+Data)
 
 
+Resources: 
 
-
-Resources: http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510#sec004
-
+http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510#sec004
