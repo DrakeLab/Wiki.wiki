@@ -13,3 +13,8 @@ Which R packages help you make Tidy Data?
 * `tidyr` -- 
 
 Note that you can save intermediate data cleaning steps, or you can clean as you as part of the data management process. Either is fine. See Good Enough Practices for a discussion.  
+
+#### Google coding style
+
+A summary of the [rules](https://google.github.io/styleguide/Rguide.xml) below were designed in collaboration with the R user community at Google. 
+
