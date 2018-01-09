@@ -1,10 +1,17 @@
-## Types of raw data
+## Raw data
 
 Data can be copied from hand-written notes into Excel, data scraped from online resources, or simulation-based data. These data are considered to be 'raw data' and should be backed up and saved in their rawest form. It's tempting to overwrite with cleaner data but resist. 
 
 [Special notes on managing data scraped from internet/other sources?]
 
 If your data do come from simulations, the files might be too large to manage this way. In this case, make sure you save the exact way that the data were generated including version number of R packages, and back up your source code on GitHub. 
+
+We try to use [google style guide](https://google.github.io/styleguide/Rguide.xml) to name data files. Other notes: 
+
+* If data are originally in Excel, save data as CSV - easier to read into R, doesn't require proprietary software 
+* If variables are not intuitive, figure out what they represent and change them to something you easily understand
+* If NA values are coded as something weird, take note and consider changing to NA so R understands
+* Name your data file as something people can easily understand `2016-05-alaska-b.csv` and save meta-data with the same name
 
 ## Managing raw data in the Drake Lab
 
