@@ -13,6 +13,6 @@ I've copied top-level headings from the outline in the [google doc](https://docs
 # Data manipulation and coding conventions - Paige
 # Project management - Paige
 # Data Visualization Practices- Michelle and Eric
-[Data Visualization Practices](Data Visualization Practices)
+[Data Visualization Practices](Data-Visualization-Practices)
 # Project management - Paige
 # Writing the manuscript - Robbie and Michelle
