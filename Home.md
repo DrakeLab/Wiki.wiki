@@ -12,6 +12,6 @@ I've copied top-level headings from the outline in the [google doc](https://docs
 # Data management - Paige
 # Data manipulation and coding conventions - Paige
 # Project management - Paige
-# Data vis practices - Michelle and Eric
+# [Data Visualization Practices](Data Visualization Practices) - Michelle and Eric
 # Project management - Paige
 # Writing the manuscript - Robbie and Michelle
