@@ -23,8 +23,36 @@ Download Python (along with Anaconda and the Python editor Jupyter)[HERE](https:
 ## JavaScript
 JavaScript is a high-level programming language that, along with HTML and CSS, makes up the core technologies of the World Wide Web! Recently we in the Drake Lab have been using JavaScript to develop embedded interactive graphics for websites to allow users to explore data. Check out our ZooVis website to see some examples! Some of the java script libraries (sets of additional functions that are somewhat like packages in R) that we've used over the course of this project include [jQuery](https://jquery.com/), [D3](https://d3js.org/), [DC](https://dc-js.github.io/dc.js/), [C3](http://c3js.org/), and [Crossfilter](http://square.github.io/crossfilter/).
 
-# Text Editors
-##LaTeX
+Composing and editing of HTML, CSS, and JavaScript can be a lot easier with a good text editor some solid options that we use in the Drake Lab are:
+[ATOM](https://atom.io/)
+[Sublime](https://www.sublimetext.com/)
 
+# Text Editors
+## LaTeX
+
+LaTeX (LAH-tekh) is a document preparation system which is widely used in academia, and commonly used in the Drake Lab for manuscript preparation. Rather than the WYSIWYG style of word processors like Microsoft Word you compose documents in plain text when working in LaTeX. Markup tags (a sort of formatting code) allows you to specify everything from the layout of the document to the italicization of a single word. This plain text and formatting code can then be compiled into a PDF or other document file type. Additional functionality is available through a variety of useful packages. You can compose, edit and collaborate on LaTeX documents using [Overleaf](https://www.overleaf.com/) or download a LaTeX editor and compiler.
+
+Do we have a recommended TeX editor for people to download? 
+
+# GIS (Geographic Information Systems)
+
+## ArcGIS/ESRI
+ArcGIS is a proprietary software from the Environmental Systems Research Institute (ESRI) used for viewing and making maps and analyzing geographic data. It also provides access to many useful geographic data layers either created or curated by ESRI. We do a lot of our GIS and geographical data analysis in R in the Drake Lab but there are many resources (I know they exist but I don't know what they are) at UGA to get really beautiful maps out of ArcGIS.
+
+Is there a machine with ArcGIS installed in the Lab? Is there a way to install it through UGA?
+
+## QGIS
+QGIS is a free and open-source desktop application for viewing, editing, and analysis of geospatial data. It can be a good free alternative to ArcGIS as it allows GUI based interaction with data layers in a way that GIS in R does not.
+
+Download QGIS [HERE](https://www.qgis.org/en/site/forusers/download.html)
+
+## GDAL
+
+## R Tools 
+
+Useful packages for GIS in R include, sp, raster, dismo, rgdal, there are so many...
+It's no longer immediately clear to me what the purpose of this section would be. Generally this page is not a how-to but a "what-to". As such should it just be an annotated list of packages?
+
+# Miscellaneous Utilities
 
 
