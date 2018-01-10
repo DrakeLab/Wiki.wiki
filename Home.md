@@ -9,6 +9,9 @@ I've copied top-level headings from the outline in the [google doc](https://docs
 # Linux and High Performance Computing - Eamon
  [SSH/FTP](SSH-FTP)
 # Software: here are tools to install and set up, we use it for x - Robbie
+
+[Software](https://github.com/DrakeLab/Wiki/wiki/Software)
+
 # Data management - Paige
 # Data manipulation and coding conventions - Paige
 # Project management - Paige
