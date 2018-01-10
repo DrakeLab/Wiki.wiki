@@ -55,4 +55,34 @@ It's no longer immediately clear to me what the purpose of this section would be
 
 # Miscellaneous Utilities
 
+## Pandoc
+
+Pandoc is a free and open source document-converter software. Most commonly in the Drake Lab we use it to convert RMarkdown documents into PDFs. Not sure what else should go here... it can also convert LaTeX but people use different things for that right?
+
+## Adobe
+
+Do we mean Adobe Acrobat here? Because if so should this really be a list of pdf management/annotation softwares? Or is this Photoshop/InDesign. If so I'm not quite sure what to say here either
+
+## GIMP
+
+GIMP is a free, open source cross-platform raster graphic (image) editor. It can be used as an alternative to Photoshop. Here in the Drake Lab USE CASES?
+
+Download GIMP [HERE](https://www.gimp.org/downloads/)
+
+## Inkscape
+
+Inkscape is a free, open source, vector graphics editor. What do we use it for?
+
+Download Inkscape [HERE](https://inkscape.org/en/)
+
+## PDFSplit!
+
+PDFSplit! is a free online tool we use to split a PDF into multiple different files.
+
+Find PDFSplit! [HERE](https://www.splitpdf.com)
+
+## PDFtk
+PDFtk (or PDFtoolkit) is a free open source cross-platform tool useful for merging and splitting pdf documents. 
+
+Download PDFtk FREE [HERE](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/)
 
