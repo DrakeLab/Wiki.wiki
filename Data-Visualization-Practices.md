@@ -66,12 +66,45 @@ Many publications require raster image (e.g. tiff, png, jpeg), which will always
 
 ### Recommended workflow for publication ready figures:
 
-1. Use the PDF device, setting the figure dimensions, font and default font size in the call to `pdf()`. Ensure all text in your plot (inside the call to `pdf()`) fits the publisher's allowed size range (for example, by specifying a multiple of the default font size using the `cex` property).  Here is an example script conforming to [PLOS figure guidelines](http://journals.plos.org/plosone/s/figures): 
+1. Use the PDF device, setting the figure dimensions, font and default font size in the call to `pdf()`. Ensure all text in your plot (inside the call to `pdf()`) fits the publisher's allowed size range (for example, by specifying a multiple of the default font size using the `cex` property).
 
-<fig1.R>
+Note: R has only 3 built-in fonts: Times, Helvetica and Courier. If you want to avoid installing fonts, use one of these three. See <http://blog.revolutionanalytics.com/2012/09/how-to-use-your-favorite-fonts-in-r-charts.html> for more on installing fonts and embedding them in pdf's.
 
 2. Open the saved pdf file in GIMP (Linux) or Photoshop (Mac, Windows). Export as TIFF with the LZW option checked.
 
+Here is an example R script using `pdf()` to draw a figure conforming to [PLOS figure guidelines](http://journals.plos.org/plosone/s/figures): 
+
+```
+# Typography
+font.family <- "Times" # Must be allowed by publisher and must be installed on your system.
+font.sizes <- seq(from = 8, # publisher's minimum point size (points)
+                 to = 12, # publisher's maximum point size (points) 
+                 length.out = 5)
+font.size.normal <- mean(font.sizes)
+font.scales <- font.sizes/mean(font.sizes)
+names(font.scales) <- names(font.sizes) <- c("XS", "S", "M", "L", "XL")
+
+# Figure dimensions
+figure.widths <- c(min=2.63, page=7.5, column=5.2) # in inches, as defined by publisher
+figure.heights <- c(min=1, page=8.75) # in inches, as defined by publisher
+
+# PDF output
+pdf(
+ file = "./output/plots/fig1.pdf",
+ title = "Figure 1", # displayed in title bar of PDF Reader
+ width = figure.widths['page'], # full width, in inches
+ height = figure.heights['page']*.7, # 70% of full height, in inches
+ family = font.family, # defined above
+ pointsize = font.size.normal # default (normal) size of text (in points). Defined above.
+)
+
+# Put your plots here. Specify a font scale factor of XS, S, M, L, or XL:
+plot(0:10, ann=false, cex=font.scales['M'])
+legend(cex=font.scales['XS'], ...) # etc.
+
+# close PDF file
+invisible(dev.off())
+```
 
 ### Managing figures files in git
 
