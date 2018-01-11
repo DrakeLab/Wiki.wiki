@@ -35,4 +35,8 @@ Plotly tends to be the most straightforward, unless you are trying to build a co
 
 The best way to export figures is through a script and not via the 'Export' button on the viewer. A script allows you to control the resolution, size, file type, font, etc. much more easily than the viewer does. Learn more the call for each type of file type [here](https://stat.ethz.ch/R-manual/R-devel/library/grDevices/html/png.html).
 
-In general, vectored images (e.g. pdf) allow for the highest resolution without too large of a file size. Most publications require at least 300 ppi (pixels per inch), often best saved as a `tiff` file, if the publication will not accept pdf.
+In general, vector images (e.g. pdf, svg) allow for the highest resolution without too large of a file size. Most publications require at least 300 ppi (pixels per inch), often best saved as a `tiff` file, if the publication will not accept pdf.
+
+### Managing figures in git
+
+If exported figures are included in a git repository, the exported images should be tracked with [git-lfs](https://git-lfs.github.com/) (Git Large File Storage). "Git Large File Storage (LFS) replaces large files such as audio samples, videos, datasets, and graphics with text pointers inside Git, while storing the file contents on a remote server like GitHub.com or GitHub Enterprise." Follow these instructions to install git-lfs, add lfs to your repository, and specify which file types or folders to track with lfs.  Thereafter, lfs works invisibly and you simply commit and push changes as usual.   
