@@ -1,4 +1,4 @@
-Page Editor: @e3b0 
+Page Editor: [@e3bo](https://github.com/e3bo)
 ***
 Welcome to the Drake Lab Wiki!
 
