@@ -1,3 +1,6 @@
+Page Editor: [@rlrichards](https://github.com/rlrichards)  
+To request edits to this page, open an issue, and tag @rlrichards
+***
 # Code
 ## R/RStudio
 Most data analysis, simulation, statistical programming, and figure generation in the Drake Lab is conducted in R. R is a free and open source language and environment for statistical computing and graphics. See [here](https://www.r-project.org/about.html) for more general details about R. There are many resources for learning and using R, some additional details about how WE use R in the Drake Lab can be found below 
