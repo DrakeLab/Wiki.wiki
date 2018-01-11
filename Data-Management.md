@@ -1,3 +1,6 @@
+Page Editor: [@paigemiller](https://github.com/paigemiller)  
+To request edits to this page, open an issue, and tag @paigemiller
+***
 ## Raw data
 
 Data can be copied from hand-written notes into Excel, data scraped from online resources, or simulation-based data. These data are considered to be 'raw data' and should be backed up and saved in their rawest form. It's tempting to overwrite with cleaner data but resist. 
