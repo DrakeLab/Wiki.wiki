@@ -1,3 +1,6 @@
+Page Editor: [@paigemiller](https://github.com/paigemiller)  
+To request edits to this page, open an issue, and tag @paigemiller
+***
 ## Incrementally improving your data
 
 #### Tidy Data: 
