@@ -105,7 +105,17 @@ legend(cex=font.scales['XS'], ...) # etc.
 # close PDF file
 invisible(dev.off())
 ```
+### Alternate figure export workflows:
 
-### Managing figures files in git
+The `tiff()` device can be used directly, although this is less reliable than the pdf().
+```
+tiff(filename = "fig1.tiff", res = 300, compression = "lzw", height=5.2, width=6, units="in")
+```
+
+`ggplot2` makes it easier to save a single plot in multiple formats. 
+
+more ?
+
+## Managing figures files in git
 
 If exported figures are included in a git repository, the exported images should be tracked with [git-lfs](https://git-lfs.github.com/) (Git Large File Storage). "Git Large File Storage (LFS) replaces large files such as audio samples, videos, datasets, and graphics with text pointers inside Git, while storing the file contents on a remote server like GitHub.com or GitHub Enterprise." Follow the [instructions](https://git-lfs.github.com/) to install git-lfs, add lfs to your repository, and specify which file types or folders to track with lfs.  Thereafter, lfs works invisibly and you simply commit and push changes as usual.   Note: git-lfs is useful for tracking large data files as well as graphics. 
