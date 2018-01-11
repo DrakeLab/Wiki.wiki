@@ -23,7 +23,8 @@ Because research is collaborative now, it is best to use a text editing software
 
 ## Bibliographies and Reference Managers
 
-* Zotero
+* [Zotero](https://www.zotero.org/)
+* [Mendeley](https://www.mendeley.com/)
 
 ## Existing Content Resources
 
