@@ -1,4 +1,5 @@
-Page Editor: [@e3bo](https://github.com/e3bo)
+Page Editor: [@e3bo](https://github.com/e3bo)  
+To request edits to this page, open an issue, and tag @e3bo
 ***
 Welcome to the Drake Lab Wiki!
 
