@@ -1,3 +1,6 @@
+Page Editor: [@allopole](https://github.com/allopole)  
+To request edits to this page, open an issue, and tag @allopole
+***
 # General guidance for data visualization
 
 Tufte, alberto cairo, other resources
