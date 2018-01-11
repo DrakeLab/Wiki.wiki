@@ -2,9 +2,14 @@
 
 In an effort to make all of the research process as transparent and reproducible as possible, we try to integrate our code and results into our manuscript writing in an automated process.
 
-### RMarkdown
+### R Markdown
 
-Maybe a short sentence about this and then link to bookdown on it?
+R Markdown allows you both to save and execute code and to generate reports and manuscripts with embedded code and figures in a single document. These .Rmd files are the most common way that we practice reproducibility here in the Drake Lab. 
+
+Check out [this helpful manual]() for more information. What resource do we want to link?
+
+Here's a good [cheat sheet](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf) as well.
+
 
 ### Other text editing software
 
