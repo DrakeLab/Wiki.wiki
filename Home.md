@@ -20,6 +20,10 @@ I've copied top-level headings from the outline in the [google doc](https://docs
 # Data Visualization Practices- Michelle and Eric
 [Data Visualization Practices](Data-Visualization-Practices)
 # Project management - Paige
+Come here when beginning a new project for steps to set up folder directory structure, ease electronic collaboration, and setting up version control, a system for managing projects over time.
+
+[Project Management](Project-Management)
+
 # Writing the manuscript - Robbie and Michelle
 
 [Writing the manuscript](https://github.com/DrakeLab/Wiki/wiki/Writing-the-Manuscript)
