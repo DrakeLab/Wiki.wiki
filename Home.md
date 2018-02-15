@@ -10,12 +10,17 @@ This wiki is currently under heavy construction. The goal is to develop a handy 
 I've copied top-level headings from the outline in the [google doc](https://docs.google.com/a/drakeresearchlab.com/document/d/1IC58rWe47eMT3ySWaSazYgBLSKmvMfzFhQcmPFV_g_E/edit?usp=sharing), which include names of assigned writers. Assigned writers should feel free to start filling in subsections with subheadings and paragraphs, possibly as new wiki pages.
 
 # Linux and High Performance Computing - Eamon
+
+This section contains info on how to use high performance computing, including the high memory machines within the Drake Lab and clusters, which are accessed via a linux terminal. This includes tips and tricks for transferring,running and manipulating your files on both the cluster and remote computers. You may need high performance computing for running code in parallel, simulations, or processing large spatial datasets, among other things.
+
  [SSH/FTP](SSH-FTP)
-# Software: here are tools to install and set up, we use it for x - Robbie
+# Software - Robbie
+Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
 
 [Software](https://github.com/DrakeLab/Wiki/wiki/Software)
 
 # Data management - Paige
+
 # Data manipulation and coding conventions - Paige
 # Data Visualization Practices- Michelle and Eric
 [Data Visualization Practices](Data-Visualization-Practices)
