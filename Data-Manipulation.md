@@ -12,9 +12,9 @@ Hadley Wickham, developer of R packages like `reshape`, `ggplot2`, `stringr`, an
 
 Which R packages help you make Tidy Data? 
 
-* `[magrittr](http://blog.revolutionanalytics.com/2014/07/magrittr-simplifying-r-code-with-pipes.html)` -- piping functions to simplify and make code easier to read. For example `my.data %>% my.function` is the same as `my.function(my.data)`
-* `dplyr` -- relevant functions/links
-* `tidyr` -- 
+* [magrittr](http://blog.revolutionanalytics.com/2014/07/magrittr-simplifying-r-code-with-pipes.html) -- piping functions to simplify and make code easier to read. For example `my.data %>% my.function` is the same as `my.function(my.data)`
+* dplyr -- relevant functions/links
+* tidyr -- 
 
 Note that you can save intermediate data cleaning steps, or you can clean as you as part of the data management process. Either is fine. See Good Enough Practices for a discussion.  
 
