@@ -2,7 +2,7 @@ Page Editor: [@paigemiller](https://github.com/paigemiller)
 To request edits to this page, open an issue, and tag @paigemiller
 ***
 
-#### Introduction to data management 
+## Introduction to data management 
 
 In our lab, we collect data for our projects from many different sources and experiments but the way we manage and store data should be uniform to some degree. This page will hopefully help us figure out our individual practices data management practices and figure out ways to record the best ones. 
 
