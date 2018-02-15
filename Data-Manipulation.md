@@ -27,7 +27,8 @@ In some circumstances, we've found that following the Google Style Guide is not 
 
 Below is an example of a google style function. Notice the comments at the beginning, the procedure for output of an error message, and overall clarity of what the function does. 
 
-`CalculateSampleCovariance <- function(x, y, verbose = TRUE) {
+`
+CalculateSampleCovariance <- function(x, y, verbose = TRUE) {
   # Computes the sample covariance between two vectors.
   #
   # Args:
@@ -51,7 +52,8 @@ Below is an example of a google style function. Notice the comments at the begin
   if (verbose)
     cat("Covariance = ", round(covariance, 4), ".\n", sep = "")
   return(covariance)
-}`
+}
+`
 
 ## Preparing data
 
