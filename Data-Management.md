@@ -2,13 +2,17 @@ Page Editor: [@paigemiller](https://github.com/paigemiller)
 To request edits to this page, open an issue, and tag @paigemiller
 ***
 
+#### Introduction to data management 
+
+In our lab, we collect data for our projects from many different sources and experiments but the way we manage and store data should be uniform to some degree. This page will hopefully help us figure out our individual practices data management practices and figure out ways to record the best ones. 
+
 ## Raw data
 
 Data can be copied from hand-written notes into Excel, data scraped from online resources, or simulation-based data. These data are considered to be 'raw data' and should be backed up and saved in their rawest form. It's tempting to overwrite with cleaner data but resist. 
 
 [Special notes on managing data scraped from internet/other sources?]
 
-If your data are from simulations, the files might be too large to manage this way. In this case, make sure you save the exact way that the data were generated including version number of R packages (see the software packrat), and back up your source code on GitHub. 
+If your data are from simulations, the files might be too large to manage this way. In this case, make sure you save the exact way that the data were generated including version number of R packages (see the software packrat), and back up your source code on GitHub.
 
 When naming data files, use [google style guide](https://google.github.io/styleguide/Rguide.xml). Other notes: 
 
@@ -31,5 +35,4 @@ Resources:
 
 1. [Good Enough Practices](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510#sec004)
 2. [Tidy Data](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=PubMed&cmd=Search&doptcmdl=Citation&defaultField=Title+Word&term=Wickham%5Bauthor%5D+AND+Tidy+Data)
-
 
