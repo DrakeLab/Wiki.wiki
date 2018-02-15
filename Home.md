@@ -26,7 +26,7 @@ Come here to learn how to install and get started using software for tasks commo
 # Project management - Paige
 Come here when beginning a new project for steps to set up folder directory structure, ease electronic collaboration, and setting up version control, a system for managing projects over time.
 
-![git](https://imgs.xkcd.com/comics/git.png)
+![git](https://imgs.xkcd.com/comics/git.png)![commit](https://imgs.xkcd.com/comics/git_commit.png)
 
 [Project Management](Project-Management)
 
