@@ -15,6 +15,8 @@ I've copied top-level headings from the outline in the [google doc](https://docs
 
 This section contains info on how to use high performance computing, including the high memory machines within the Drake Lab and clusters, which are accessed via a linux terminal. This includes tips and tricks for transferring,running and manipulating your files on both the cluster and remote computers. You may need high performance computing for running code in parallel, simulations, or processing large spatial datasets, among other things.
 
+![clusters](https://imgs.xkcd.com/comics/security.png)
+
  [SSH/FTP](SSH-FTP)
 # [Software - Robbie](Software)
 Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
