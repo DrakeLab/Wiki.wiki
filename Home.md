@@ -44,7 +44,7 @@ Come here for general guidelines for designing figures, from layout to the R cod
 
 # Writing the manuscript - Robbie and Michelle
 
-
+Come here to learn about the tools commonly used in the lab to write manuscripts and other documents. There are also several links to lab specific info on writing content.
 
 [Writing the manuscript](https://github.com/DrakeLab/Wiki/wiki/Writing-the-Manuscript)
 
