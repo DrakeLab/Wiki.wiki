@@ -10,18 +10,22 @@ Come here when beginning a new project for steps to set up folder directory stru
 
 # Look before you leap
 
-Plan out what steps and milestones you will have to reach an answer to your research question. This guide is aimed at starting and finishing computational projects, so chances are you will be writing plenty of code and/or dealing with some data. Some of that code will of course need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out GitHub along with this list of databases that DrakeLab members have found interesting and useful: 
+Plan out what steps and milestones you will have to reach an answer to your research question. In the Drake Lab, we often are asked to write a modeling project [protocol](https://docs.google.com/document/d/1CKTxT5GPrVnvJzgeFOGtmwS2DGosXV68OMtKWlnppZI/edit). As your filling out the protocol take note of what methods, software, or data you will need. Some of that software/code will of course need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out this list of databases that Drake Lab members have found interesting and useful: 
 
 * Ecology and Environmental Science Databases: http://libguides.adelaide.edu.au/ecology/databases
 * Project Tycho
 * CDC Influenza Data
 
+# Get ready to learn a Version Control System, especially if the project requires collaboration
 
-Armed with data and a research question, ready to start writing code, but how do you start off on the right foot? What if your project has multiple people contributing to code writing? 
+Understand the capabilities of version control and how it can help you in your everyday work and how it can make collaborative work less painful. For that, we recommend watching this introductory video from the software carpentry course. http://software- carpentry.org/4_0/vc/intro.html. 
+
+We typically use Git & GitHub in the Drake Lab. Good links to learn how to use Git are:
+* Git Immersion: ‘A guided tour that walks through the fundamentals of git, inspired by the premise that to know a thing is to do it.’: www.http://gitimmersion.com/
+* A Visual Git Reference: ‘This page gives brief, visual reference for the most common
+commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
 
 
-
-Resources: 
+# More resources: 
 
 * http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003506
-
