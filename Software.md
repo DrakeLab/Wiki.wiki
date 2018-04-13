@@ -47,7 +47,7 @@ Composing and editing of HTML, CSS, and JavaScript can be a lot easier with a go
 # Text Editors
 ## LaTeX
 
-LaTeX (LAH-tekh) is a document preparation system which is widely used in academia, and commonly used in the Drake Lab for manuscript preparation. Rather than the WYSIWYG style of word processors like Microsoft Word you compose documents in plain text when working in LaTeX. Markup tags (a sort of formatting code) allows you to specify everything from the layout of the document to the italicization of a single word. This plain text and formatting code can then be compiled into a PDF or other document file type. Additional functionality is available through a variety of useful packages. You can compose, edit and collaborate on LaTeX documents using [Overleaf](https://www.overleaf.com/) or download a LaTeX editor and compiler. 
+LaTeX (LAH-tekh) is a document preparation system which is widely used in academia, and commonly used in the Drake Lab for manuscript preparation. Rather than the WYSIWYG style of word processors like Microsoft Word you compose documents in plain text when working in LaTeX. Markup tags (a sort of formatting code) allows you to specify everything from the layout of the document to the italicization of a single word. This plain text and formatting code can then be compiled into a PDF or other document file type. Additional functionality is available through a variety of useful packages. Here's a useful [introduction](http://www.andy-roberts.net/writing/latex) for beginners. You can compose, edit and collaborate on LaTeX documents using [Overleaf](https://www.overleaf.com/) or download a LaTeX editor and compiler. 
 
 Do we have a recommended TeX editor for people to download? 
 
