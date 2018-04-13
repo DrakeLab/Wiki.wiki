@@ -1,6 +1,20 @@
 Page Editor: [@rlrichards](https://github.com/rlrichards)  
 To request edits to this page, open an issue, and tag @rlrichards
 ***
+
+# Overview
+
+There are some basic computational tools that will make computational research projects much easier if you learn them early, some of which are more specific to coding practices, but some are also useful for the presentation of work:
+
+* The Linux command line, as well as a command line text editor such as emacs or vi
+* Simple text file processing tools, such as sed and awk, and grep for searching for phrases in
+files (useful when you are debugging)
+* Scripting languages such as bash (or more usefully perl or python)
+* A build utility such as make, CMake or SCons
+* A job scheduler such as PBS
+* LaTeX for presenting mathematics in written documents
+* A literature reference (bibliography) manager
+
 # Code
 ## R/RStudio
 Most data analysis, simulation, statistical programming, and figure generation in the Drake Lab is conducted in R. R is a free and open source language and environment for statistical computing and graphics. See [here](https://www.r-project.org/about.html) for more general details about R. There are many resources for learning and using R, some additional details about how WE use R in the Drake Lab can be found below 
@@ -88,4 +102,3 @@ Find PDFSplit! [HERE](https://www.splitpdf.com)
 PDFtk (or PDFtoolkit) is a free open source cross-platform tool useful for merging and splitting pdf documents. 
 
 Download PDFtk FREE [HERE](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/)
-
