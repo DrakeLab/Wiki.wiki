@@ -37,4 +37,6 @@ Summary statistics are the first figures used to represent nearly every dataset.
 
 ## Preparation for and notes on analysis
 
-Writing ODE model, GLMs, basic analyses that we often do?
+* Data camp's article on basic statistics: https://www.statmethods.net/stats/index.html
+* And on advanced statistics: https://www.statmethods.net/advstats/index.html
+* Aaron King's guide to ODE's in R: https://kingaa.github.io/thid/odes/ODEs_in_R.pdf
