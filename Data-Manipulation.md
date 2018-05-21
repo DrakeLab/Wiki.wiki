@@ -21,12 +21,6 @@ Which R packages help you achieve Tidy Data? See this analyticsvidhya [article](
 * tidyr -- the cheat sheet above also helps with tidyr functions but here are [some](https://rpubs.com/bradleyboehmke/data_wrangling) [more](https://www.youtube.com/watch?v=RbUWwuJeUC8) [resources](https://community.rstudio.com/t/base-r-and-the-tidyverse/2965). The last link brings you to an R community discussion about using Base R vs the tidyverse.
 * reshape, and more!
 
-## Use google's R style guide
-
-When writing code, we usually strive for a set of coding syntax [rules](https://google.github.io/styleguide/Rguide.xml) laid out by the R user community at Google. Syntax in the coding world means the spelling and grammar of a programming language. The guide was designed to make code easier to read, share, and verify. In the Data Management Section, we recommended also saving files according to the Google Style Guide.   
-
-In some circumstances, we've found that following the Google Style Guide is not practical or beneficial. For example, for variables, `variable.name` is preferred in google style but `variableName` is "accepted". However, sometimes parsing code from different sources leads to problems with the period case style but not the camelback case style. Many people in the lab also use camelcase to separate variables/data objects from functions which we often name with a verb (like "get") then an underscore and then the object of interest (like "stats"): `get_stats`. [other circumstances we've encountered?]
-
 ## Summarize data with descriptive statistics
 
 Summary statistics are the first figures used to represent nearly every dataset. They also form the foundation for complicated computations and analyses. Thus, it's important that we can do these statistics in a nice, reproducible, efficient way. 
