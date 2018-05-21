@@ -10,7 +10,7 @@ Come here when beginning a new project for steps to set up folder directory stru
 
 # Look before you leap
 
-Plan out what steps and milestones you will have to reach an answer to your research question. In the Drake Lab, we often are asked to write a modeling project [protocol](https://docs.google.com/document/d/1CKTxT5GPrVnvJzgeFOGtmwS2DGosXV68OMtKWlnppZI/edit). As your filling out the protocol take note of what methods, software, or data you will need. Some of that software/code will of course need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out this list of databases that Drake Lab members have found interesting and useful: 
+Plan out what steps and milestones you will have to reach an answer to your research question. In the Drake Lab, we often are asked to write a modeling project [protocol](https://docs.google.com/document/d/1CKTxT5GPrVnvJzgeFOGtmwS2DGosXV68OMtKWlnppZI/edit). As your filling out the protocol take note of what methods, software, or data you will need. Some code will need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out this list of databases that Drake Lab members have found interesting and useful (should we actually try listing databases here??): 
 
 * Ecology and Environmental Science Databases: http://libguides.adelaide.edu.au/ecology/databases
 * Project Tycho
@@ -19,7 +19,14 @@ Plan out what steps and milestones you will have to reach an answer to your rese
 
 # Setting up a neat project/folder directory
 
-* [Tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer
+A [good project layout](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) will ultimately make your life easier:
+
+* It will help ensure the integrity of your data;
+* It makes it simpler to share your code with someone else (a lab-mate, collaborator, or supervisor);
+* It allows you to easily upload your code with your manuscript submission;
+* It makes it easier to pick the project back up after a break.
+
+See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) for tips on doing this in R with Rmd. Here are more specific [tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer including for starting project directories
 
 # Get ready to learn a Version Control System, especially if the project requires collaboration
 
