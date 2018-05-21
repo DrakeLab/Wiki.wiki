@@ -15,6 +15,11 @@ Plan out what steps and milestones you will have to reach an answer to your rese
 * Ecology and Environmental Science Databases: http://libguides.adelaide.edu.au/ecology/databases
 * Project Tycho
 * CDC Influenza Data
+* WHO
+
+# Setting up a neat project/folder directory
+
+* [Tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer
 
 # Get ready to learn a Version Control System, especially if the project requires collaboration
 
@@ -25,6 +30,10 @@ We typically use Git & GitHub in the Drake Lab. Good links to learn how to use G
 * A Visual Git Reference: ‘This page gives brief, visual reference for the most common
 commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
 
+# Communication & Task management
+
+* Slack for communication about projects (mobile & desktop app)
+* Trello for tasks, grouping tasks, assigning tasks (able to integrate with slack)
 
 # More resources: 
 
