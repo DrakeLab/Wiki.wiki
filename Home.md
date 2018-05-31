@@ -13,11 +13,7 @@ I've copied top-level headings from the outline in the [google doc](https://docs
 
 # High Performance Computing Essentials - Eamon
 
-This section provides a brief introduction to high performance computing (HPC) resources and techniques typically used by lab members. This includes tips and tricks for transferring, running and manipulating your files on remote computers such as clusters. You may need high performance computing for running data-analysis code in parallel, performing simulations, or processing large, spatial data sets, among other things. But before getting wrapped up in the technical details of a computationally intensive project, it is often worth considering whether you may achieve your goals with a simpler algorithm which requires few, if any, computational resources. 
-
-![clusters](https://imgs.xkcd.com/comics/security.png)
-
-On the other hand, computational resources keep growing and becoming easier to use, so using them may be the best choice. The links below provide an assortment of quick-start guides for routine HPC-related tasks in this lab.
+This section provides a brief introduction to high performance computing (HPC) resources and techniques typically used by lab members. This includes tips and tricks for transferring, running and manipulating your files on remote computers such as clusters. You may need high performance computing for running data-analysis code in parallel, performing simulations, or processing large, spatial data sets, among other things. But before getting wrapped up in the technical details of a computationally intensive project, it is often worth considering whether you may achieve your goals with a simpler algorithm which requires few, if any, computational resources. On the other hand, computational resources keep growing and becoming easier to use, so using them may be the best choice. The links below provide an assortment of quick-start guides for routine HPC-related tasks in this lab.
 
  [How to transfer files and commands to remote computers](SSH-SFTP)
 # [Software - Robbie](Software)
