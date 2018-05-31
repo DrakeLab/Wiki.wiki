@@ -19,7 +19,7 @@ This section provides a brief introduction to high performance computing (HPC) r
 
 On the other hand, computational resources keep growing and becoming easier to use, so using them may be the best choice. The links below provide an assortment of quick-start guides for routine HPC-related tasks in this lab.
 
- [How to set up an SSH/FTP server on a GNU/Linux computer](SSH-FTP-setup)
+ [How to transfer files and commands to remote computers](SSH-FTP)
 # [Software - Robbie](Software)
 Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
 
