@@ -17,7 +17,7 @@ This section provides a brief introduction to high performance computing (HPC) r
 
 ![clusters](https://imgs.xkcd.com/comics/security.png)
 
-On the other hand, computational resources are keep growing and becoming easier to use, so using them may be the best choice. The links below provide an assortment of quick-start guides for routine HPC-related tasks in this lab.
+On the other hand, computational resources keep growing and becoming easier to use, so using them may be the best choice. The links below provide an assortment of quick-start guides for routine HPC-related tasks in this lab.
 
  [SSH/FTP](SSH-FTP)
 # [Software - Robbie](Software)
