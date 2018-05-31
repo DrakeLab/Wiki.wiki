@@ -6,12 +6,12 @@ SSH stands for Secure Shell, a communication protocol, and SFTP stands for SSH F
 
 # Setting up an SSH server on a Linux system
 
-To be able to "SSH into" a computer, it must have an SSH server running on it. Installing such a server is easy on Ubuntu, which is the specific type of Linux found on most HPC systems in the Drake lab. The basic instructions are in the Ubuntu wiki [here](https://help.ubuntu.com/community/SSH/OpenSSH/Configuring). Please give careful consideration to increasing the security above default levels. In particular, disabling password authentication and instead using [SSH Keys](https://help.ubuntu.com/community/SSH/OpenSSH/Keys) is highly recommended. Setting up SSH keys, and many other administrative tasks, is easier when each user of the machine has their own user account. Creating such accounts can be done in about a minute with the [adduser command](https://help.ubuntu.com/community/AddUsersHowto)  logs into the 
+To be able to "SSH into" a computer, it must have an SSH server running on it. Installing such a server is easy on Ubuntu, which is the specific type of Linux found on most HPC systems in the Drake lab. The basic instructions are in the Ubuntu wiki [here](https://help.ubuntu.com/community/SSH/OpenSSH/Configuring). Please give careful consideration to increasing the security above default levels. In particular, disabling password authentication and instead using [SSH Keys](https://help.ubuntu.com/community/SSH/OpenSSH/Keys) is highly recommended. Setting up SSH keys, and many other administrative tasks, is easier when each user of the machine has their own user account. Creating such accounts can be done in about a minute with the [adduser command](https://help.ubuntu.com/community/AddUsersHowto). SSH access for each user can be controlled by whether the user's public keys is placed on a line of the file `.ssh/authorized_keys` within the user's home directory.  
 
-Common pitfall: Have you set up an SSH server but are unable to connect from other computers? Make sure the firewall is configured to let SSH traffic in. [Here's](https://help.ubuntu.com/community/UFW) a guide to describing one way to do it.
+Have you set up an SSH server but are unable to connect from other computers? Make sure the firewall is configured to let SSH traffic in. [Here's](https://help.ubuntu.com/community/UFW) a guide to describing one way to do it.
 
 If you've never used a terminal or a text editor before, this task may be a bit overwhelming for you. 
-It may be appropriate to ask IT staff members or more experienced peers for help.
+It may be a good idea to ask IT staff members or more experienced people you know for help.
 
  
 
