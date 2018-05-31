@@ -11,11 +11,13 @@ I've copied top-level headings from the outline in the [google doc](https://docs
 
 # The Drake Lab Philosophy to Doing Science
 
-# Linux and High Performance Computing - Eamon
+# High Performance Computing Essentials - Eamon
 
-This section contains info on how to use high performance computing, including the high memory machines within the Drake Lab and clusters, which are accessed via a linux terminal. This includes tips and tricks for transferring,running and manipulating your files on both the cluster and remote computers. You may need high performance computing for running code in parallel, simulations, or processing large spatial datasets, among other things.
+This section provides a brief introduction to high performance computing resources and techniques typically used by lab members. This includes tips and tricks for transferring, running and manipulating your files on remote computers such as clusters. You may need high performance computing for running data-analysis code in parallel, performing simulations, or processing large, spatial data sets, among other things. But before getting wrapped up in the technical details of a computationally intensive project, it is often worth considering whether you may achieve your goals with a simpler algorithm which requires few, if any, computational resources. 
 
 ![clusters](https://imgs.xkcd.com/comics/security.png)
+
+On the other hand, computational resources are keep growing and becoming easier to use, so using them may be the best choice. The links below provide an assortment of quick-start guides for routine HPC-related tasks in this lab.
 
  [SSH/FTP](SSH-FTP)
 # [Software - Robbie](Software)
