@@ -4,6 +4,23 @@ To request edits to this page, open an issue, and tag @e3bo
 
 SSH stands for Secure Shell, a communication protocol, and SFTP stands for SSH File Transfer Protocol. We typically use SSH to maintain remote sessions on high-performance computers from laptops and personal workstations connected by the network. We use SFTP to send files to and from such computers over the network.
 
+# Connecting to an SSH server
+
+An SSH server is running on most of the high-performance computers in the Drake Lab. The following table contains the IP addresses and ports needed to connect, as well as a summary of the hardware on each system.
+
+| computer name | location | IP address    | SSH port |memory | # cores | CPU GHz | 
+|---------------|----------|-------|---|---|---|---|
+|   OSE-WS191   |  141 (post doc office) | 172.18.244.86 | 22 | 188G | 32 | 2.1 |
+|  OSE-WS148    |  145 (small room off of lab 144) | 172.18.244.88 |9922 | 188G | 24 | 3.47 | 
+
+
+
+
+
+## From Windows
+
+Windows users may connect to SSH servers 
+
 # Setting up an SSH server on a Linux system
 
 To be able to "SSH into" a computer, it must have an SSH server running on it. Installing such a server is easy on Ubuntu, which is the specific type of Linux found on most HPC systems in the Drake lab. The basic instructions are in the Ubuntu wiki [here](https://help.ubuntu.com/community/SSH/OpenSSH/Configuring). Please give careful consideration to increasing the security above default levels. In particular, disabling password authentication and instead using [SSH Keys](https://help.ubuntu.com/community/SSH/OpenSSH/Keys) is highly recommended. Setting up SSH keys, and many other administrative tasks, is easier when each user of the machine has their own user account. Creating such accounts can be done in about a minute with the [adduser command](https://help.ubuntu.com/community/AddUsersHowto). On a multi-user system, SSH access for each user can be controlled by whether the user's public keys is placed on a line of the file `.ssh/authorized_keys` within the user's home directory.  
