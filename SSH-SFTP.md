@@ -25,6 +25,10 @@ Once you have your public-private key pair, you must paste the public key in the
      chmod 600 ~/.ssh/authorized_keys
      chmod 700 ~/.ssh
 
+## Connecting from a computer that's off the UGA network
+
+If the computer that you want to connect from is not on UGA's campus, you will probably need to start a VPN session before you can connect to the Drake Lab computer. This is not difficult, but it does require a few minutes to set up. Instructions are available [here.](https://eits.uga.edu/access_and_security/infosec/tools/vpn/) In addition to the officially supported Cisco AnyConnect client, the open-source [OpenConnect client](https://www.infradead.org/openconnect/) has also been found to work on Linux.
+
 # Setting up an SSH server on a Linux system
 
 To be able to "SSH into" a computer, it must have an SSH server running on it. Installing such a server is easy on Ubuntu, which is the specific type of Linux found on most HPC systems in the Drake lab. The basic instructions are in the Ubuntu wiki [here](https://help.ubuntu.com/community/SSH/OpenSSH/Configuring). Please give careful consideration to increasing the security above default levels. In particular, disabling password authentication and instead using [SSH Keys](https://help.ubuntu.com/community/SSH/OpenSSH/Keys) is highly recommended. Setting up SSH keys, and many other administrative tasks, is easier when each user of the machine has their own user account. Creating such accounts can be done in about a minute with the [adduser command](https://help.ubuntu.com/community/AddUsersHowto). On a multi-user system, SSH access for each user can be controlled by whether the user's public keys is placed on a line of the file `.ssh/authorized_keys` within the user's home directory.  
@@ -33,7 +37,3 @@ Have you set up an SSH server but are unable to connect from other computers? Ma
 
 If you've never used a terminal or a text editor before, this task may be a bit overwhelming for you. 
 It may be a good idea to ask IT staff members or more experienced people you know for help.
-
- 
-
-Note to self: remember to include tips for getting additional help, using documentation
