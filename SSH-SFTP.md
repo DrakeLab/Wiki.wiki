@@ -12,7 +12,7 @@ An SSH server is running on several of the shared computers in the Drake Lab. Th
 |---------------|----------|-------|---|---|---|---|---|
 |   OSE-WS191   |  141 (post doc office) | 172.18.244.86 | 22 | 188G | 32 | 2.1 | ATI Mobility Radeon HD 5430 |
 |  OSE-WS148    |  145 (small room off of lab 144) | 172.18.244.88 |9922 | 188G | 24 | 3.47 | ATI Mobility Radeon HD 5430 |
-| OSE-4094 | 151A (Drake Lab conference room) |  172.18.244.94   | 22 | 3.8G | 2 | 0.8 | Intel 3rd Gen Core processor Graphics Controller |
+| OSE-4094 | 151A (Drake Lab conference room) |  172.18.244.94   | 22 | 3.8G | 2 | 0.8 | Intel  |
 
 The computer in the conference room is not recommended for intensive jobs. It runs a server so that files may be easily sent to it for viewing during meetings.
 
@@ -21,7 +21,10 @@ The computer in the conference room is not recommended for intensive jobs. It ru
 
 ## From Windows
 
-Windows users may connect to SSH servers 
+Windows users may connect to SSH servers using the venerable putty application, which is available for free download from the [developer's website.](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) The manual for putty is available [here.](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/) Currently, to connect to any Drake Lab computer's, it is necessary to use SSH keys for authentication. [This page](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter8.html#pubkey) of the manual explains how to generate a key with putty. Regarding the choice of key type, any one that works with the SSH-2 protocol should be fine. Once you have your public-private key pair, you must paste the public key in the file `.ssh/authorized_keys` in the home directory of the user you wish to connect as. Because password-based login is disabled, you have to either send your key to someone who already can connect to add your file. There are many alternatives---for example, you could email the file to yourself, start a local session at the keyboard, and download your public key onto the computer. (By the way, please be careful never to send your private key by email, which is not a secure method of communciation.) If you create the directory `.ssh/authorized_keys` on the computer running the server yourself, it may be necessary for you to adjust the file permissions for everything to work. The following commands should do the trick:
+
+     chmod 600 ~/.ssh/authorized_keys
+     chmod 700 ~/.ssh
 
 # Setting up an SSH server on a Linux system
 
