@@ -3,9 +3,15 @@ To request edits to this page, open an issue, and tag @allopole
 ***
 # General guidance for data visualization
 
-Tufte, alberto cairo, other resources
+These resources offer ways to visualize data to support your narrative and tell a story, but don't focus on using a specific type of software or coding language.
 
-[R graph gallery](https://www.r-graph-gallery.com/)
+- [Edward Tufte](https://www.edwardtufte.com/tufte/): Very minimalist approach to data visualization. Some of his books are on the lab bookshelft
+
+- [Alberto Cairo](http://www.thefunctionalart.com/): He has two books, *The Functional Art* and *The Truthful Art*, that offer a lot of guidance on how to use data visualizations to tell a story. His [visualization wheel](https://www.researchgate.net/profile/Maurizio_Bocconcino/publication/321326283/figure/fig2/AS:565586897760256@1511857832021/The-visualization-wheel.png) can be especially helpful.
+
+- Claus Wilke's [Fundamentals of Data Visualization](http://serialmentor.com/dataviz/): Wilke contributes to a lot of `ggplot` geometries and add-ons, and this book (made using `bookdown` in R!) is a good introduction to some general rules of thumb for data visualization.
+
+- [R graph gallery](https://www.r-graph-gallery.com/): This is more `R` specific, but does give you some examples of types of plots you can make, with code to create it, if you're struggling to think of one.
 
 
 # Data visualization in R
@@ -117,7 +123,6 @@ tiff(filename = "fig1.tiff", res = 300, compression = "lzw", height=5.2, width=6
 
 `ggplot2` makes it easier to save a single plot in multiple formats. 
 
-more ?
 
 ## Managing figures files in git
 
