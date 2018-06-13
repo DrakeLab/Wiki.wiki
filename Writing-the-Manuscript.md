@@ -32,5 +32,5 @@ Because research is collaborative now, it is best to use a text editing software
 ## Existing Content Resources
 
 * John's Fifteen Steps to writing a manuscript
-* LaTeX cover letter template
+* LaTeX cover letter template: [zipped folder of everything you need](CoverLetter.zip)
 * CARS method of introductions
