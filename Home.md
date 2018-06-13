@@ -38,13 +38,13 @@ Come here to learn about how to manage data from different sources, including ho
 
 This covers our lab's approach to syntax and code review. (maybe a list of packages and contact people for each)
 
-# Data Visualization Practices- Michelle and Eric
+# [Data Visualization Practices](Data-Visualization-Practices) - Michelle and Eric
 Come here for general guidelines for designing figures, from layout to the R code to file formats.
 
 [Data Visualization Practices](Data-Visualization-Practices)
 
 
-# Writing the manuscript - Robbie and Michelle
+# [Writing the manuscript](Writing-the-Manuscript) - Robbie and Michelle
 
 Come here to learn about the tools commonly used in the lab to write manuscripts and other documents. There are also several links to lab specific info on writing content.
 
