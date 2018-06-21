@@ -43,7 +43,13 @@ My cursor is then positioned at the prompt at the bottom and any commands I type
 
      ssh-keygen
 
-in a terminal and follow the prompts. The default answers to all questions are usually reasonable if you are in doubt about what to choose. After generating the keyfile, you may add it to `authorized_keys` in any number of ways, as discussed [in this section](#adding-public-keys).
+in a terminal and follow the prompts. The default answers to all questions are usually reasonable if you are in doubt about what to choose. Please use a strong passphrase for your private key. You can avoid the need to type it very often by using [ssh-agent](https://linux.die.net/man/1/ssh-agent). Usually, this boils down to typing
+
+    ssh-add
+
+and then entering your passphrase so that your default private key is stored in the authentication agent.
+
+After generating the keyfile, you may add it to `authorized_keys` in any number of ways, as discussed [in this section](#adding-public-keys).
 
 ## Connecting from a computer that's off the UGA network
 
