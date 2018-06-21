@@ -27,23 +27,24 @@ Once you have your public-private key pair, you must paste the public key in the
 
 ## Connecting from a Mac or Linux system
 
-Most Mac or Linux systems have an ssh client application installed, which has the name ``ssh``. Often the manual is also installed and may be consulted by typing ``man ssh`` in a terminal. Many manuals are available on [this website](https://linux.die.net/man/). As is the case for many standard command-line applications, [the manual](https://linux.die.net/man/1/ssh) is extensive and contains a wealth of useful information. However, basic use of the application requires only the simple command to connect to another computer. Here's the command I use to connect to one of the high-memory systems:
+Most Mac or Linux systems have an ssh client application installed, which has the name ``ssh``. Often the manual is also installed and may be consulted by typing ``man ssh`` in a terminal. Many manuals are available on websites like [this one](https://linux.die.net/man/). As is the case for many standard command-line applications, [the manual](https://linux.die.net/man/1/ssh) is extensive and contains a wealth of useful information. However, basic use of the application requires only the simple command to connect to another computer. Here's the command I use to connect to one of the high-memory systems:
 
-     ssh ebodea@172.18.244.86
+     ssh -p 9922 ebodea@172.18.244.88
 
-After successfully running this in my terminal, I obtain output such as the following
+The '-p 9922' is required only because the computer with IP address 172.18.244.88 currently has its SSH server running on the non-standard port of 9922.
+After successfully running this in my terminal, I obtain output such as the following.
 
-     Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 3.13.0-66-generic x86_64)
+     Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 3.13.0-129-generic x86_64)
 
       * Documentation:  https://help.ubuntu.com/
 
-     67 packages can be updated.
-     47 updates are security updates.
+     39 packages can be updated.
+     35 updates are security updates.
 
-     Last login: Wed Jun 20 17:12:00 2018 from 172.18.244.105
-     ebodea@OSE-WS191:~$ 
+     Last login: Mon Jun 11 09:03:23 2018 from 172.18.244.105
+     ebodea@OSE-WS148:~$ 
 
-My cursor is then positioned at the prompt at the bottom and any commands I type there are run on the one of the high memory systems. In order for you to connect to  a computer in this way, one of your public SSH keys must be in the `authorized_keys` file of the user you which to connect as. If you do not have such a keyfile, you man easily generate one using [`ssh-keygen`](https://linux.die.net/man/1/ssh-keygen). Simply execute
+My cursor is then positioned at the prompt at the bottom and any commands I type there are run on the one of the computer OSE-WS148, and can thus make use of rather a lot of memory. In order for you to connect to  a computer in this way, one of your public SSH keys must be in the `authorized_keys` file of the user you which to connect as. If you do not have such a keyfile, you man easily generate one using [`ssh-keygen`](https://linux.die.net/man/1/ssh-keygen). Simply execute
 
      ssh-keygen
 
