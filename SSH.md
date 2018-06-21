@@ -2,7 +2,7 @@ Page Editor: [@e3bo](https://github.com/e3bo)
 To request edits to this page, open an issue, and tag @e3bo
 ***
 
-SSH stands for Secure Shell, a communication protocol. We typically use SSH to maintain remote sessions on high-performance computers from laptops and personal workstations connected by the network.
+SSH stands for Secure Shell, a communication protocol. We typically use SSH to maintain remote sessions on high-performance computers from laptops and personal workstations connected by the network. Also, establishing an SSH connection is a first step in other common tasks such as transferring files between computers and connecting to an RStudio server.
 
 # Connecting to an SSH server
 
