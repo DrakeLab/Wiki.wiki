@@ -2,7 +2,7 @@ Page Editor: [@e3bo](https://github.com/e3bo)
 To request edits to this page, open an issue, and tag @e3bo
 ***
 
-SSH stands for Secure Shell, a communication protocol, and SFTP stands for SSH File Transfer Protocol. We typically use SSH to maintain remote sessions on high-performance computers from laptops and personal workstations connected by the network. We use SFTP to send files to and from such computers over the network.
+SSH stands for Secure Shell, a communication protocol. We typically use SSH to maintain remote sessions on high-performance computers from laptops and personal workstations connected by the network.
 
 # Connecting to an SSH server
 
