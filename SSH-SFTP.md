@@ -16,14 +16,38 @@ An SSH server is running on several of the shared computers in the Drake Lab. Th
 
 The computer in the conference room is not recommended for intensive jobs. It runs a server so that files may be easily sent to it for viewing during meetings.
 
-## From Windows
+## Connecting from a Windows computer
 
 Windows users may connect to SSH servers using the venerable putty application, which is available for free download from the [developer's website.](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) The manual for putty is available [here.](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/) Currently, to connect to any Drake Lab computer's, it is necessary to use SSH keys for authentication. [This page](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter8.html#pubkey) of the manual explains how to generate a key with putty. Regarding the choice of key type, any one that works with the SSH-2 protocol should be fine. Also please choose a strong passphrase for your key. If you will be using SSH frequently, you can avoid the need to type it in very often by using [pageant](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter9.html#pageant).
 
-Once you have your public-private key pair, you must paste the public key in the file `.ssh/authorized_keys` in the home directory of the user you wish to connect as. Because remote login without a key is disabled, you at this point ask someone else who already has a key to connect to add your public key to the appropriate file. Alternatively, you could email the file to yourself, start a local session at the keyboard, and download your public key onto the computer. (By the way, please be careful never to send your private key by email, which is not a secure method of communciation.) If you create the directory `.ssh/authorized_keys` on the computer running the server yourself, it may be necessary for you to adjust the file permissions for everything to work. The following commands should do the trick:
+Once you have your public-private key pair, you must paste the public key in the file `.ssh/authorized_keys` in the home directory of the user you wish to connect as. Because remote login without a key is disabled, you at this point ask someone else who already has a key to connect to add your public key to the appropriate file. Alternatively, you could email the file to yourself, start a local session at the keyboard, and download your public key onto the computer. (By the way, please be careful never to send your private key by email, which is not a secure method of communication.) If you create the directory `.ssh/authorized_keys` on the computer running the server yourself, it may be necessary for you to adjust the file permissions for everything to work. The following commands should do the trick:
 
      chmod 600 ~/.ssh/authorized_keys
      chmod 700 ~/.ssh
+
+## Connecting from a Mac or Linux system
+
+Most Mac or Linux systems have an ssh client application installed, which has the name ``ssh``. Often the manual is also installed and may be consulted by typing ``man ssh`` in a terminal. Many manuals are available on [this website](https://linux.die.net/man/). As is the case for many standard command-line applications, [the manual](https://linux.die.net/man/1/ssh) is extensive and contains a wealth of useful information. However, basic use of the application requires only the simple command to connect to another computer. Here's the command I use to connect to one of the high-memory systems:
+
+     ssh ebodea@172.18.244.86
+
+After successfully running this in my terminal, I obtain output such as the following
+
+     Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 3.13.0-66-generic x86_64)
+
+      * Documentation:  https://help.ubuntu.com/
+
+     67 packages can be updated.
+     47 updates are security updates.
+
+     Last login: Wed Jun 20 17:12:00 2018 from 172.18.244.105
+     ebodea@OSE-WS191:~$ 
+
+My cursor is then positioned at the prompt at the bottom and any commands I type there are run on the one of the high memory systems. In order for you to connect to  a computer in this way, one of your public SSH keys must be in the `authorized_keys` file of the user you which to connect as. If you do not have such a keyfile, you man easily generate one using [`ssh-keygen`](https://linux.die.net/man/1/ssh-keygen). Simply execute
+
+     ssh-keygen
+
+in a terminal and follow the prompts. The default answers to all questions are usually reasonable if you are in doubt about what to choose. After generating the keyfile, you may add it to `authorized_keys` in any number of ways, as discussed in the section on connecting from Windows.
 
 ## Connecting from a computer that's off the UGA network
 
