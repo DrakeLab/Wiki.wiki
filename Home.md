@@ -9,6 +9,8 @@ This wiki is currently under heavy construction. The goal is to develop a handy 
 
 I've copied top-level headings from the outline in the [google doc](https://docs.google.com/a/drakeresearchlab.com/document/d/1IC58rWe47eMT3ySWaSazYgBLSKmvMfzFhQcmPFV_g_E/edit?usp=sharing), which include names of assigned writers. Assigned writers should feel free to start filling in subsections with subheadings and paragraphs, possibly as new wiki pages.
 
+If you don't find the answer to the question you have, please submit an issue here: (link to issues)
+
 # The Drake Lab Philosophy to Doing Science
 
 # High Performance Computing Essentials - Eamon
@@ -49,4 +51,3 @@ Come here for general guidelines for designing figures, from layout to the R cod
 Come here to learn about the tools commonly used in the lab to write manuscripts and other documents. There are also several links to lab specific info on writing content.
 
 [Writing the manuscript](https://github.com/DrakeLab/Wiki/wiki/Writing-the-Manuscript)
-
