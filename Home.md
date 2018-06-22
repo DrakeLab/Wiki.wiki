@@ -9,7 +9,7 @@ This wiki is currently under heavy construction. The goal is to develop a handy 
 
 I've copied top-level headings from the outline in the [google doc](https://docs.google.com/a/drakeresearchlab.com/document/d/1IC58rWe47eMT3ySWaSazYgBLSKmvMfzFhQcmPFV_g_E/edit?usp=sharing), which include names of assigned writers. Assigned writers should feel free to start filling in subsections with subheadings and paragraphs, possibly as new wiki pages.
 
-If you don't find the answer to the question you have, please submit an issue [here](https://github.com/DrakeLab/Wiki/issues/new).
+If you don't find the answer to the question you have, please submit an issue [here](https://github.com/DrakeLab/Wiki/issues/new/choose).
 
 # The Drake Lab Philosophy to Doing Science
 
