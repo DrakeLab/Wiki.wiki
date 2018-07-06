@@ -8,9 +8,9 @@ Come here when beginning a new project for steps to set up folder directory stru
 
 ***
 
-# Look before you leap
+# Planning project steps
 
-Plan out what steps and milestones you will have to reach an answer to your research question. In the Drake Lab, we often are asked to write a modeling project [protocol](https://docs.google.com/document/d/1CKTxT5GPrVnvJzgeFOGtmwS2DGosXV68OMtKWlnppZI/edit). As your filling out the protocol take note of what methods, software, or data you will need. Some code will need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out this list of databases that Drake Lab members have found interesting and useful (should we actually try listing databases here??): 
+Plan out what steps and milestones you will have to reach an answer to your research question. In the Drake Lab, we often are asked to write a modeling project [protocol](https://docs.google.com/document/d/1CKTxT5GPrVnvJzgeFOGtmwS2DGosXV68OMtKWlnppZI/edit). As you are filling out the protocol take note of what methods, software, or data you will need. Some code will need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out this list of databases that Drake Lab members have found interesting and useful: 
 
 * Ecology and Environmental Science Databases: http://libguides.adelaide.edu.au/ecology/databases
 * Project Tycho
