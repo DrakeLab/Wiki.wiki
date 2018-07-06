@@ -28,7 +28,7 @@ A [good project layout](https://swcarpentry.github.io/r-novice-gapminder/02-proj
 
 See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) for tips on doing this in R with Rmd. Here are more specific [tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer including for starting project directories
 
-<img width="400" src="https://raw.githubusercontent.com/DrakeLab/Wiki/master/directory_org.png?token=ANegLILcSZSbKFuKkYzSBE8IAFIspg29ks5bSLl8wA%3D%3D">
+<img width="600" src="https://raw.githubusercontent.com/DrakeLab/Wiki/master/directory_org.png?token=ANegLILcSZSbKFuKkYzSBE8IAFIspg29ks5bSLl8wA%3D%3D">
 
 # Get ready to learn a Version Control System, especially if the project requires collaboration
 
