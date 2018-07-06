@@ -28,6 +28,7 @@ A [good project layout](https://swcarpentry.github.io/r-novice-gapminder/02-proj
 
 See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) for tips on doing this in R with Rmd. Here are more specific [tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer including for starting project directories
 
+
 # Get ready to learn a Version Control System, especially if the project requires collaboration
 
 Understand the capabilities of version control and how it can help you in your everyday work and how it can make collaborative work less painful. For that, we recommend watching this introductory video from the software carpentry course. http://software-carpentry.org/4_0/vc/intro.html. 
