@@ -20,6 +20,7 @@ This section is currently a stub.
 This section provides a brief introduction to high performance computing (HPC) resources and techniques typically used by lab members. This includes tips and tricks for transferring, running and manipulating your files on remote computers such as clusters. You may need high performance computing for running data-analysis code in parallel, performing simulations, or processing large, spatial data sets, among other things. But before getting wrapped up in the technical details of a computationally intensive project, it is often worth considering whether you may achieve your goals with a simpler algorithm which requires few, if any, computational resources. On the other hand, computational resources keep growing and becoming easier to use, so using them may be the best choice. The links below provide an assortment of quick-start guides for routine HPC-related tasks in this lab.
 
  [Getting started using SSH to run commands remotely](SSH)
+ [Installing and removing software on the high-memory machines](package-management)
 
 ## [Software - Robbie](Software)
 Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
