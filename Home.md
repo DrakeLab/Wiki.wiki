@@ -21,7 +21,7 @@ This section provides a brief introduction to high performance computing (HPC) r
 
 - [Getting started using SSH to run commands remotely](SSH)
 - [Connecting to RStudio Server on the high-memory machines](RStudio-tunnel)
-- [Installing and removing software on the high-memory machines](Software-package-management-on-the-high-memory-machines)
+- [Installing and removing software on the high-memory machines](Package-management)
 
 ## [Software - Robbie](Software)
 Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
