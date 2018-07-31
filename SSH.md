@@ -75,4 +75,4 @@ Once a user has a public-private SSH key pair, to access the server the public k
 
 ## Removing public keys
 
-If someone leaves the lab or otherwise has no need to access a computer remotely, it would be best to remove their public key from the all `authorized_keys` files. There's no reason to needless increase the number of keys floating around that permit access to our lab's data and resources.
+If someone leaves the lab or otherwise has no need to access a computer remotely, it would be best to remove their public key from all `authorized_keys` files. There's no reason to needless increase the number of keys floating around that permit access to our lab's data and resources.
