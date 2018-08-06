@@ -10,7 +10,7 @@ Come here when beginning a new project for steps to set up folder directory stru
 
 # Planning project steps
 
-Plan out what steps and milestones you will have to reach an answer to your research question. In the Drake Lab, we often are asked to write a modeling project [protocol](https://docs.google.com/document/d/1CKTxT5GPrVnvJzgeFOGtmwS2DGosXV68OMtKWlnppZI/edit). As you are filling out the protocol take note of what methods, software, or data you will need. Some code will need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out this list of databases that Drake Lab members have found interesting and useful: 
+Plan out what steps and milestones you will have to reach an answer to your research question. In the Drake Lab, we often are asked to write a modeling project [protocol](https://github.com/DrakeLab/Wiki/tree/master/lab-docs/project-protocols). As you are filling out the protocol take note of what methods, software, or data you will need. Some code will need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out this list of databases that Drake Lab members have found interesting and useful: 
 
 * Ecology and Environmental Science Databases: http://libguides.adelaide.edu.au/ecology/databases
 * Project Tycho
@@ -27,8 +27,7 @@ A [good project layout](https://swcarpentry.github.io/r-novice-gapminder/02-proj
 * It makes it easier to pick the project back up after a break.
 
 See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) for tips on doing this in R with Rmd. Here are more specific [tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer including for starting project directories. If you'd like to clone a Github repo to get started, you can visit [here](https://github.com/Reproducible-Science-Curriculum/rr-init) or [here](https://github.com/thejunglejane/research-template). Below is a basic framework for how might think about organizing files on your computer:
-
-![Directory](https://github.com/DrakeLab/Wiki/lab-docs/project-directory.png)
+![Directory](https://github.com/DrakeLab/Wiki/tree/master/lab-docs/project-directory.png)
 
 # Get ready to learn a Version Control System, especially if the project requires collaboration
 
