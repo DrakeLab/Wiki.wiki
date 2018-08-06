@@ -28,7 +28,7 @@ A [good project layout](https://swcarpentry.github.io/r-novice-gapminder/02-proj
 
 See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) for tips on doing this in R with Rmd. Here are more specific [tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer including for starting project directories. If you'd like to clone a Github repo to get started, you can visit [here](https://github.com/Reproducible-Science-Curriculum/rr-init) or [here](https://github.com/thejunglejane/research-template). Below is a basic framework for how might think about organizing files on your computer:
 
-[[directory_org.png]]
+![Directory organization](https://raw.github.com/DrakeLab/Wiki/directory_org.png)
 
 # Get ready to learn a Version Control System, especially if the project requires collaboration
 
