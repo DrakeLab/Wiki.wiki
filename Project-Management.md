@@ -8,12 +8,14 @@ Come here when beginning a new project for steps to set up folder directory stru
 
 ***
 
-# Planning project steps
+# Getting a computation project started
 
-Plan out what steps and milestones you will have to reach an answer to your research question. In the Drake Lab, we often are asked to write a modeling project [protocol](https://github.com/DrakeLab/Wiki/tree/master/lab-docs/project-protocols). As you are filling out the protocol take note of what methods, software, or data you will need. Some code will need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! If you are trying to find data online, check out this list of databases that Drake Lab members have found interesting and useful: 
+Once you have a computational project in mind, you will be asked to write a modeling project [protocol](https://github.com/DrakeLab/Wiki/tree/master/lab-docs/project-protocols). The goal of the protocols is to write exactly what you plan to do and why. This includes a short but succinct background paragraph of the context of the study, a description of method of data collection/study design, any external data sources, and a checklist of things that need to be done (and when). Once you and the co-authors agree on the project's protocol, it shouldn't be changed much. If you do change it, make sure to document why at the end of the document. As you are filling out the protocol take note of what methods, software, or data you will need. Some code will need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! 
+
+If you are looking for more data sources, check out this list that Drake Lab members have found useful in the past: 
 
 * Ecology and Environmental Science Databases: http://libguides.adelaide.edu.au/ecology/databases
-* Project Tycho
+* Project Tycho -- take note of how clean specific data are (in the past, we've noticed some oddities with cumulative/incidence data, missing data, wrong data)
 * CDC Influenza Data
 * WHO
 
