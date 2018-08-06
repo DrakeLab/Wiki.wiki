@@ -16,5 +16,5 @@ In some circumstances, we've found that following the Google Style Guide is not 
 
 ## Profiling code: 
 
-* Profiling code to quantify the computational cost of different parts of your programs:
-http://en.wikipedia.org/wiki/Profiling_(computer_programming)
+Profiling code allows you to quantify the computational cost of different parts of your programs
+This may be important if you have very computationally intensive projects. [More information on profiling code?]
