@@ -14,7 +14,7 @@ In some circumstances, we've found that following the Google Style Guide is not 
 * Partner programming
 * If making HTML content, test it on multiple browsers before dissemination
 
-## Check how long different parts of your code take: 
+## Profiling code: 
 
 * Profiling code to quantify the computational cost of different parts of your programs:
 http://en.wikipedia.org/wiki/Profiling_(computer_programming)
