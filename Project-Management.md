@@ -23,12 +23,13 @@ If you are looking for more data sources, check out this list that Drake Lab mem
 
 A [good project layout](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) will ultimately make your life easier:
 
-* It will help ensure the integrity of your data;
-* It makes it simpler to share your code with someone else (a lab-mate, collaborator, or supervisor);
-* It allows you to easily upload your code with your manuscript submission;
-* It makes it easier to pick the project back up after a break.
+* Ensures the integrity of data
+* Makes it simpler to share your code with someone else (a lab-mate, collaborator, or supervisor)
+* Allows you to easily upload your code with your manuscript submission
+* Makes it easier to pick the project back up after a break
 
 See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) for tips on doing this in R with Rmd. Here are more specific [tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer including for starting project directories. If you'd like to clone a Github repo to get started, you can visit [here](https://github.com/Reproducible-Science-Curriculum/rr-init) or [here](https://github.com/thejunglejane/research-template). Below is a basic framework for how might think about organizing files on your computer:
+
 ![Directory](https://github.com/DrakeLab/Wiki/tree/master/lab-docs/project-directory.png)
 
 # Get ready to learn a Version Control System, especially if the project requires collaboration
@@ -40,10 +41,11 @@ We typically use Git & GitHub in the Drake Lab. Good links to learn how to use G
 * A Visual Git Reference: ‘This page gives brief, visual reference for the most common
 commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
 
-# Communication & Task management
+# Communication & task management
 
-* Slack for communication about projects (mobile & desktop app)
-* Trello for tasks, grouping tasks, assigning tasks (able to integrate with slack)
+* Email for anything you may want to be able to refer back to over a longer period of time 
+* Slack for more immediate communication about projects (mobile & desktop app) that may not be as important to refer back to over a longer period of time
+* We would like to try Trello for task management. This app allows grouping and assigning tasks. It is possible to integrate Trello with slack. We will update this item if Drake Lab members successfully implement a task management system. 
 
 # Sharing your dissertation research
 
