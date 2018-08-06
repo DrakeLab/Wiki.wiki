@@ -47,10 +47,6 @@ commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
 * Slack for more immediate communication about projects (mobile & desktop app) that may not be as important to refer back to over a longer period of time
 * We would like to try Trello for task management. This app allows grouping and assigning tasks. It is possible to integrate Trello with slack. We will update this item if Drake Lab members successfully implement a task management system. 
 
-# Sharing your dissertation research
-
-Once projects are published or you leave the lab, we would like to save it within the DrakeLab GitHub (public or private?). Before then, most grad students keep their research private. The lab has also used figshare/dryad for permanent deposition of research/data rather than just making GitHub repos public. Doing so makes sure what you publish is cleaner and doesn’t have info that you may not want everyone to be able to see (such as rejected journal submissions/protocols/etc).
-
 # More resources 
 
 * http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003506
