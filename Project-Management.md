@@ -8,7 +8,7 @@ Come here when beginning a new project for steps to set up folder directory stru
 
 ***
 
-# Getting a computation project started
+# Getting a computational project started
 
 Once you have a computational project in mind, you will be asked to write a modeling project [protocol](https://github.com/DrakeLab/Wiki/tree/master/lab-docs/project-protocols). The goal of the protocols is to write exactly what you plan to do and why. This includes a short but succinct background paragraph of the context of the study, a description of method of data collection/study design, any external data sources, and a checklist of things that need to be done (and when). Once you and the co-authors agree on the project's protocol, it shouldn't be changed much. If you do change it, make sure to document why at the end of the document. As you are filling out the protocol take note of what methods, software, or data you will need. Some code will need to be written yourself but there are a lot of resources online (GitHub, SourceForge, CRAN) that may be helpful. Also, don't forget to ask other members of the Lab of OSE community! 
 
@@ -45,6 +45,10 @@ commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
 * Slack for communication about projects (mobile & desktop app)
 * Trello for tasks, grouping tasks, assigning tasks (able to integrate with slack)
 
-# More resources: 
+# Sharing your dissertation research
+
+Once projects are published or you leave the lab, we would like to save it within the DrakeLab GitHub (public or private?). Before then, most grad students keep their research private. The lab has also used figshare/dryad for permanent deposition of research/data rather than just making GitHub repos public. Doing so makes sure what you publish is cleaner and doesn’t have info that you may not want everyone to be able to see (such as rejected journal submissions/protocols/etc).
+
+# More resources 
 
 * http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003506
