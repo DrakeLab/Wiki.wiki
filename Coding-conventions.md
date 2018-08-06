@@ -8,7 +8,7 @@ When writing code, we usually strive for a set of coding syntax [rules](https://
 
 In some circumstances, we've found that following the Google Style Guide is not practical or beneficial. For example, for variables, `variable.name` is preferred in google style but `variableName` is "accepted". However, sometimes parsing code from different sources leads to problems with the period case style but not the camelback case style. Many people in the lab also use camelcase to separate variables/data objects from functions which we often name with a verb (like "get") then an underscore and then the object of interest (like "stats"): `get_stats`. [other circumstances we've encountered?]
 
-## Code reviews
+## Reviewing code
 
 * Have someone else review your code
 * Partner programming
