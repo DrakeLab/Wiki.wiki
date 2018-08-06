@@ -29,9 +29,11 @@ In the Drake Lab, we don't have a uniform way of storing data [we should perhaps
 
 Summarized personal communication with Tad about management in the Hastings lab for data collected from experimental studies, "We have hard copies of data in binders. These data get entered into Excel and are saved on a shared drive that exists on a server." [Should we start something like this, does it already exist?]. Either way, you should ensure your data are backed up in more than one location (external hard-drives, cloud options?)
 
-## Submit data to a reputable DOI-issuing repo
+# Sharing your dissertation research
 
-Your data will likely to be useful in the future for yourself and others. Sites such as [Figshare](https://figshare.com), [Dryad](http://datadryad.org), and [Zenodo](https://zenodo.org) allow others to find your work, use it, and cite it. [What are the advantages to each??]
+Once projects are published or you leave the lab, we would like to save it within the DrakeLab GitHub (public or private?). Before then, most grad students keep their in-progress research private. 
+
+The lab has also submitted published projects [Figshare](https://figshare.com), [Dryad](http://datadryad.org), and [Zenodo](https://zenodo.org) for permanent deposition of research/data rather than just making GitHub repos public. Doing so makes sure what you publish is cleaner and doesn’t have info that you may not want everyone to be able to see (such as rejected journal submissions/protocols/etc).
 
 Resources: 
 
