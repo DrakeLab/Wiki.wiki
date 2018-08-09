@@ -23,7 +23,7 @@ This section provides a brief introduction to high performance computing (HPC) r
 - [Moving files to and from remote computers](File-transfer)
 - [Connecting to RStudio Server on the high-memory machines](RStudio-tunnel)
 - [Installing and removing software on the high-memory machines](Package-management)
-- [Tips for tear-free working on remote computers](Tear-free)
+- [Tips for tear-free HPC](Tear-free)
 
 ## [Software - Robbie](Software)
 Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
