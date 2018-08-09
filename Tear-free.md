@@ -2,7 +2,7 @@ For those coming to the world of the command line and remote servers from the wo
 
 ## How to store SSH connection settings
 
-Windows users using putty can store the IP address and hostname for a frequently used SSH server in a menu entry as described in [the manual](https://the.earth.li/~sgtatham/putty/0.63/htmldoc/Chapter4.html#config-session). Linux and Mac users can achieve the same effect by creating an entry in the file at `~/.ssh/config`. My work computer has the following entries:
+Windows users using putty can store the IP address and hostname for a frequently used SSH server in a menu entry as described in [the manual](https://the.earth.li/~sgtatham/putty/0.63/htmldoc/Chapter4.html#config-session). Linux and Mac users using OpenSSH can achieve the same effect by creating an entry in the file at `~/.ssh/config`. My work computer has the following entries:
 
     Host monster
       Port 22
