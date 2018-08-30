@@ -1,4 +1,18 @@
-For those coming to the world of the command line and remote servers from the world of user-friendly graphical interfaces, there can be tears of pain that accompany the tears of joy that result from the discovery of new powers. The command line can seem to be a very inconvenient and unpleasant way to interact with a computer. However, many of the irritants that result from working on the command line can be avoided by using a few convenient tools or configuration options. This page collects those which are likely relevant to Drake lab members.
+For those coming to the world of the command line and remote servers from the world of user-friendly graphical interfaces, there can be tears of pain that accompany the tears of joy that result from the discovery of new powers. The command line can seem to be a very inconvenient and unpleasant way to interact with a computer. However, many of the irritants that result from working on the command line can be avoided by using a few convenient tools or 
+configuration options. This page collects those which are likely relevant to Drake lab members.
+
+## How to start a job that keeps running after you disconnect from the remote server
+
+You can start a job that will keep running after you disconnect from the server by running the job in the background and ensuring that the hangup signal is blocked with `nohup`. For example, if you are using the bash shell (which is the default on the Drake lab computers) and have a script called `my-long-running-analysis.sh` in your current directory, you could start it like
+
+    nohup ./my-long-running-analysis.sh &
+
+The `nohup` part makes the command immune to hangups and the `&` puts the process which is executing the script into the background. In fact, the `nohup` part is not always needed as default settings often block the hangup signal, but is unlikely to hurt anything.  
+
+
+
+
+
 
 ## How to store SSH connection settings
 
