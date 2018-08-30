@@ -3,9 +3,9 @@ configuration options. This page collects those which are likely relevant to Dra
 
 ## How to start a job that keeps running after you disconnect from the remote server
 
-You can start a job that will keep running after you disconnect from the server by running the job in the background and ensuring that the hangup signal is blocked with `nohup`. For example, if you are using the bash shell (which is the default on the Drake lab computers) and have a script called `my-long-running-analysis.sh` in your current directory, you could start it like
+You can start a job that will keep running after you disconnect from the server by running the job in the background and ensuring that the hangup signal is blocked with `nohup`. For example, if you are using the bash shell (which is the default on the Drake lab computers) and have an R script called `my-long-running-analysis.R` in your current directory, you could start it like
 
-    nohup ./my-long-running-analysis.sh &
+    nohup Rscript my-long-running-analysis.R &
 
 The `nohup` part makes the command immune to hangups and the `&` puts the process which is executing the script into the background. In fact, the `nohup` part is not always needed as default settings often block the hangup signal, but is unlikely to hurt anything.  
 
