@@ -31,6 +31,6 @@ Because research is collaborative now, it is best to use a text editing software
 
 ## Existing Content Resources
 
-* [John's Fifteen Steps to writing a manuscript](Wiki/lab-docs/johns-ms-reviewing.pdf)
+* [John's Fifteen Steps to writing a manuscript](https://github.com/DrakeLab/Wiki/lab-docs/johns-ms-reviewing.pdf)
 * LaTeX cover letter template: [zipped folder of everything you need](https://github.com/DrakeLab/Wiki/files/1916986/CoverLetter.zip)
 * CARS method of introductions
