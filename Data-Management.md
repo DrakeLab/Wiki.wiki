@@ -6,7 +6,7 @@ To request edits to this page, open an issue, and tag @paigemiller
 
 In our lab, we collect data for our projects from many different sources and experiments but the way we manage and store data should be uniform to some degree. This page will hopefully help us figure out our individual practices data management practices and figure out ways to record the best ones. 
 
-Data camp's data management page seems really helpful and in line with suggested Drake Lab practices: https://www.statmethods.net/management/index.html
+Data camp's data management page is really helpful and in line with suggested Drake Lab practices: https://www.statmethods.net/management/index.html
 
 ## Raw data
 
