@@ -31,9 +31,9 @@ Summarized personal communication with Tad about management in the Hastings lab 
 
 # Sharing your dissertation research
 
-Once projects are published or you leave the lab, we would like to save it within the DrakeLab GitHub (public or private?). Before then, most grad students keep their in-progress research private. 
+Once projects are published or you leave the lab, save it within the DrakeLab GitHub. Before research is published, the Github repo should be kept private. Published works should be archived in a public repository with a DOI. The associated repo can then be kept private or made public, depending on the aims of the research.
 
-The lab has also submitted published projects [Figshare](https://figshare.com), [Dryad](http://datadryad.org), and [Zenodo](https://zenodo.org) for permanent deposition of research/data rather than just making GitHub repos public. Doing so makes sure what you publish is cleaner and doesn’t have info that you may not want everyone to be able to see (such as rejected journal submissions/protocols/etc).
+The definitive, public archive of lab research should be submitted to [Figshare](https://figshare.com), [Dryad](http://datadryad.org), or [Zenodo](https://zenodo.org) for permanent deposition of research/data rather than just making GitHub repos public. Doing so makes sure what you publish is cleaner and doesn’t have info that you may not want everyone to be able to see (such as rejected journal submissions/protocols/etc).
 
 Resources: 
 
