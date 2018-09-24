@@ -47,48 +47,38 @@ Composing and editing of HTML, CSS, and JavaScript can be a lot easier with a go
 # Text Editors
 ## LaTeX
 
-LaTeX (LAH-tekh) is a document preparation system which is widely used in academia, and commonly used in the Drake Lab for manuscript preparation. Rather than the WYSIWYG style of word processors like Microsoft Word you compose documents in plain text when working in LaTeX. Markup tags (a sort of formatting code) allows you to specify everything from the layout of the document to the italicization of a single word. This plain text and formatting code can then be compiled into a PDF or other document file type. Additional functionality is available through a variety of useful packages. Here's a useful [introduction](http://www.andy-roberts.net/writing/latex) for beginners. You can compose, edit and collaborate on LaTeX documents using [Overleaf](https://www.overleaf.com/) or download a LaTeX editor and compiler. 
+LaTeX (LAH-tekh) is a document preparation system which is widely used in academia, and commonly used in the Drake Lab for manuscript preparation. Rather than the WYSIWYG style of word processors like Microsoft Word you compose documents in plain text when working in LaTeX. Markup tags (a sort of formatting code) allows you to specify everything from the layout of the document to the italicization of a single word. This plain text and formatting code can then be compiled into a PDF or other document file type. Additional functionality is available through a variety of useful packages. Here's a useful [introduction](http://www.andy-roberts.net/writing/latex) for beginners. You can compose, edit and collaborate on LaTeX documents using [Overleaf](https://www.overleaf.com/) and use RStudio to compile on desktops. 
 
-Do we have a recommended TeX editor for people to download? 
+
 
 # GIS (Geographic Information Systems)
 
-## ArcGIS/ESRI
+## ArcGIS/ESRI/QGIS
 ArcGIS is a proprietary software from the Environmental Systems Research Institute (ESRI) used for viewing and making maps and analyzing geographic data. It also provides access to many useful geographic data layers either created or curated by ESRI. We do a lot of our GIS and geographical data analysis in R in the Drake Lab but there are many resources (I know they exist but I don't know what they are) at UGA to get really beautiful maps out of ArcGIS.
 
-Is there a machine with ArcGIS installed in the Lab? Is there a way to install it through UGA?
-
-## QGIS
 QGIS is a free and open-source desktop application for viewing, editing, and analysis of geospatial data. It can be a good free alternative to ArcGIS as it allows GUI based interaction with data layers in a way that GIS in R does not.
 
 Download QGIS [HERE](https://www.qgis.org/en/site/forusers/download.html)
 
-## GDAL
+These tools have been used occasionally in the lab but we generally recommend R for GIS.
 
-## R Tools 
-
-Useful packages for GIS in R include, sp, raster, dismo, rgdal, there are so many...
-It's no longer immediately clear to me what the purpose of this section would be. Generally this page is not a how-to but a "what-to". As such should it just be an annotated list of packages?
 
 # Miscellaneous Utilities
 
 ## Pandoc
 
-Pandoc is a free and open source document-converter software. Most commonly in the Drake Lab we use it to convert RMarkdown documents into PDFs. Not sure what else should go here... it can also convert LaTeX but people use different things for that right?
+Pandoc is a free and open source document-converter software. Most commonly in the Drake Lab we use it to convert RMarkdown documents into PDFs. 
 
-## Adobe
-
-Do we mean Adobe Acrobat here? Because if so should this really be a list of pdf management/annotation softwares? Or is this Photoshop/InDesign. If so I'm not quite sure what to say here either
 
 ## GIMP
 
-GIMP is a free, open source cross-platform raster graphic (image) editor. It can be used as an alternative to Photoshop. Here in the Drake Lab USE CASES?
+GIMP is a free, open source cross-platform raster graphic (image) editor. It can be used as an alternative to Photoshop. In the lab it is widely used for photo editing including photos for publications (e.g. micrograph photos, equipment set up) and web design.
 
 Download GIMP [HERE](https://www.gimp.org/downloads/)
 
 ## Inkscape
 
-Inkscape is a free, open source, vector graphics editor. What do we use it for?
+Inkscape is a free, open source, vector graphics editor. It is useful for generating line drawings, concept figures, etc. We also find it handy to extract images from published work.
 
 Download Inkscape [HERE](https://inkscape.org/en/)
 
