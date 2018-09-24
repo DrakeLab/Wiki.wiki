@@ -37,7 +37,7 @@ See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) f
 Understand the capabilities of version control and how it can help you in your everyday work and how it can make collaborative work less painful. For that, we recommend watching this introductory video from the software carpentry course. http://software-carpentry.org/4_0/vc/intro.html. 
 
 We typically use Git & GitHub in the Drake Lab. Good links to learn how to use Git are:
-* Git Immersion: ‘A guided tour that walks through the fundamentals of git, inspired by the premise that to know a thing is to do it.’: www.http://gitimmersion.com/
+* Git Immersion: ‘A guided tour that walks through the fundamentals of git, inspired by the premise that to know a thing is to do it.’: http://gitimmersion.com/
 * A Visual Git Reference: ‘This page gives brief, visual reference for the most common
 commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
 
