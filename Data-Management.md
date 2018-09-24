@@ -23,9 +23,14 @@ When naming data files, use [google style guide](https://google.github.io/styleg
 
 # Sharing your dissertation research
 
-Once projects are published or you leave the lab, save it within the DrakeLab GitHub. Before research is published, the Github repo should be kept private. Published works should be archived in a public repository with a DOI. The associated repo can then be kept private or made public, depending on the aims of the research.
+Once projects are published or you leave the lab, save it within the DrakeLab GitHub. Before research is published, the Github repo should be kept private. Naming the project repo on Drake-Lab GitHub should follow these tips to increase standardization: 
 
-The definitive, public archive of lab research should be submitted to [Figshare](https://figshare.com), [Dryad](http://datadryad.org), or [Zenodo](https://zenodo.org) for permanent deposition of research/data rather than just making GitHub repos public. Doing so makes sure what you publish is cleaner and doesn’t have info that you may not want everyone to be able to see (such as rejected journal submissions/protocols/etc).
+* where relevant use surname or grant name/nickname 
+* separate words by hyphens
+* use descriptive, meaningful words
+* e.g., "evans-mosq-field-study"
+
+Published works should be archived in a public repository with a DOI. The associated repo can then be kept private or made public, depending on the aims of the research. The definitive, public archive of lab research should be submitted to [Figshare](https://figshare.com), [Dryad](http://datadryad.org), or [Zenodo](https://zenodo.org) for permanent deposition of research/data rather than just making GitHub repos public. Doing so makes sure what you publish is cleaner and doesn’t have info that you may not want everyone to be able to see (such as rejected journal submissions/protocols/etc).
 
 Resources: 
 
