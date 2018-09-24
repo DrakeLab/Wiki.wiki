@@ -20,7 +20,7 @@ Because research is collaborative now, it is best to use a text editing software
 
 |               | Pros          | Cons  |
 | ------------- |:------------- | ----- |
-| Google docs    | version control, easy editing, accessible anywhere, not OS specific | cannot insert citations, must convert to other format(.doc, .tex) for journal submission |
+| Google docs    | version control, easy editing, accessible anywhere, not OS specific | must convert to other format(.doc, .tex) for journal submission |
 | LateX/Overleaf    |easy citation formatting and control, precise formatting, Overleaf allows online collaboration|not everyone knows LaTex, steep learning curve|
 | Word (and other word processors)|WYSIWYG, more widely used, allows edits via track changes|doesn't work across OS, formatting can be a pain|
 
@@ -28,6 +28,7 @@ Because research is collaborative now, it is best to use a text editing software
 
 * [Zotero](https://www.zotero.org/)
 * [Mendeley](https://www.mendeley.com/)
+* [Paperpile](https://paperpile.com/): For use with Google products, (3$/month as of Sept. 2018)
 
 ## Existing Content Resources
 
