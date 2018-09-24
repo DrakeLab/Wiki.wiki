@@ -28,9 +28,9 @@ A [good project layout](https://swcarpentry.github.io/r-novice-gapminder/02-proj
 * Allows you to easily upload your code with your manuscript submission
 * Makes it easier to pick the project back up after a break
 
-See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) for tips on doing this in R with Rmd. Here are more specific [tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer including for starting project directories. If you'd like to clone a Github repo to get started, you can visit [here](https://github.com/Reproducible-Science-Curriculum/rr-init) or [here](https://github.com/thejunglejane/research-template). Below is a basic framework for how might think about organizing files on your computer:
+See [here](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) for tips on doing this in R with Rmd. Here are more specific [tips](http://www.asianefficiency.com/organization/organizing-files-folders-documents/) for organizing files on your computer including for starting project directories. If you'd like to clone a Github repo to get started, you can visit [here](https://github.com/Reproducible-Science-Curriculum/rr-init) or [here](https://github.com/thejunglejane/research-template). 
 
-![Directory](https://github.com/DrakeLab/Wiki/tree/master/lab-docs/project-directory.png)
+
 
 # Get ready to learn a Version Control System, especially if the project requires collaboration
 
