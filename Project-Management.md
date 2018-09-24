@@ -41,6 +41,8 @@ We typically use Git & GitHub in the Drake Lab. Good links to learn how to use G
 * A Visual Git Reference: ‘This page gives brief, visual reference for the most common
 commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
 
+![](https://nvie.com/img/git-model@2x.png)
+
 # Communication & task management
 
 * Email for anything you may want to be able to refer back to over a longer period of time 
