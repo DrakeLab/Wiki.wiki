@@ -46,7 +46,7 @@ Yes, with a third party tool. See for example: <https://github.com/josegonzalez/
 
 ---
 
-# Drake Lab Project Policy <mark>DRAFT</mark>
+# Drake Lab Project Policy - _**DRAFT**_
 
 ## Definitions
 
@@ -161,9 +161,7 @@ All new projects should be named using the following conventions.  Existing Drak
 ### Instructions for creating a GitHub Repository
 
 - Log in to GitHub. 
-- Click on the "New" button. <img src="images/newrepo.png" height="20" ></img>
-
-
+- Click on the "New" button. <img src="https://github.com/DrakeLab/Wiki/blob/master/images/newrepo.png" height="20" ></img>
 - Select `DrakeLab` or `project-aero` as the owner.  
 - Enter a repository name following our [project naming conventions](#project-naming-conventions).
 - Enter the full project name as the Description.
@@ -172,17 +170,17 @@ All new projects should be named using the following conventions.  Existing Drak
 - Leave `Add .gitignore: None`  `Add a license` for now. You can add these later if you need them.  
 - click `Create Repository`
 
-<img src="/images/createrepo.png" style="border:1px solid #021a40;"></img>
-<img src="images/createrepo.png" style="border:1px solid #021a40;"></img>
+> ![](https://github.com/DrakeLab/Wiki/blob/master/images/createrepo.png)
 
 #### Add Optional Topic Tags
 
 After you have created your repository, you may add Topic Tags to help people search for your project by topic.  To add topics, click on `manage topics` under the description:
 
-<img src="images/topics.png" style="border:1px solid #021a40;"></img>
+> ![](https://github.com/DrakeLab/Wiki/blob/master/images/topics.png)
+
 ...
 
-<img src="images/topictags.png" style="border:1px solid #021a40;"></img>
+> ![](https://github.com/DrakeLab/Wiki/blob/master/images/topictags.png)
 
 **List of suggested topics:**
 
@@ -190,4 +188,4 @@ After you have created your repository, you may add Topic Tags to help people se
 - zika  
 - malaria  
 - simulation  
-- <mark>need a curated list of tags</mark>  
+- _**need a curated list of tags**_
