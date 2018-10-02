@@ -1,3 +1,15 @@
+Page Editor: [@allopole](https://github.com/allopole)  
+To request edits to this page, open an issue, and tag @allopole
+***
+
+This page covers policy concerning naming, archiving and tracking of all projects done in Drake Lab. 
+
+Come here first when beginning a new project of any kind.  Includes steps to set up project repository.
+
+Additional information on setting up a computation project can be found on [this page](https://github.com/DrakeLab/Wiki/wiki/Project-Management).
+
+***
+
 # Drake Lab Project Policy discussion 
 
 ### Needs/Goals :
@@ -13,7 +25,7 @@
 - keep full curated history of project. deadends etc.
 - encourage use of tags. Not required. So need a tag system.
 - curated TOC
-- statement about IP. Dissertaion owned by UGA. Licensed to student not other way round.
+- statement about IP. Dissertation owned by UGA. Licensed to student not other way round.
 
 ### Constraints
 
@@ -29,7 +41,7 @@
 - **Is there a limit on number of GitHub repos?**  
 No. Academic organizations and paid plans can have unlimited number of private repos.
 
-- **Can we mirror a whole github organization locally as a backup solution?**  
+- **Can we mirror a whole GitHub organization locally as a backup solution?**  
 Yes, with a third party tool. See for example: <https://github.com/josegonzalez/python-github-backup>. This would require a local server and someone with code-savvy to be in charge of regular backups.
 
 ---
@@ -48,7 +60,7 @@ Any individual or team research or work done at UGA resulting in or intended to 
 
 This includes but is not limited to:
 
-- Dissertation (typically each chapter shoudl be a separate Project.)
+- Dissertation (typically each chapter should be a separate Project.)
 - Sponsored student projects
 - Grant-funded research
 
@@ -61,7 +73,7 @@ _**Note about Intellectual Property:** All intellectual work done at UGA or as p
 - presentations (those go on presentation database - put on wiki)
 - any task or thing without a **protocol**.  If you can't write up a plan for it, it isn't a **project**.
 
-_**Note:** GitHub has a concept called "Projects" which should not be confused with our definition of a project. GitHub's "projects" are a way to manage tasks **within a reposotory**. In our usage, the Drake Lab Project **is the repository**._
+_**Note:** GitHub has a concept called "Projects" which should not be confused with our definition of a project. GitHub's "projects" are a way to manage tasks **within a repository**. In our usage, the Drake Lab Project **is the repository**._
 
 ## Elements of a Project
 
@@ -137,7 +149,7 @@ For example, a second paper arising out of the same research should be part of a
 
 ### Project Naming Conventions
 
-All new projects should be named using the following conventions.  Existing Drake Lab repositories may be renamed in the future.  If you are trasnfering your repository over to a Drake Lab GitHub orginaization, you shoudl also rename it following these conventions.
+All new projects should be named using the following conventions.  Existing Drake Lab repositories may be renamed in the future.  If you are transferring your repository over to a Drake Lab GitHub organization, you should also rename it following these conventions.
 
 <mark style="background-color:red;">This naming convention may still need some thinking/more examples: • how to label lab projects vs small group projects vs aero projects.</mark>
 
@@ -160,7 +172,7 @@ All new projects should be named using the following conventions.  Existing Drak
 - Leave `Add .gitignore: None`  `Add a license` for now. You can add these later if you need them.  
 - click `Create Repository`
 
-
+<img src="/images/createrepo.png" style="border:1px solid #021a40;"></img>
 <img src="images/createrepo.png" style="border:1px solid #021a40;"></img>
 
 #### Add Optional Topic Tags
