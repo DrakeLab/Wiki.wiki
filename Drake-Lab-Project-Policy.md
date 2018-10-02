@@ -34,6 +34,7 @@ Additional information on setting up a computation project can be found on [this
 - some large datasets 
 	- git lfs or lon local storage.
 - mix of public/private docs within one project
+	- answered by separating Product from Project.  Project is private, Product can be public.
 
 
 ### Questions
