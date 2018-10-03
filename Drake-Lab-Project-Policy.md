@@ -45,6 +45,11 @@ No. Academic organizations and paid plans can have unlimited number of private r
 - **Can we mirror a whole GitHub organization locally as a backup solution?**  
 Yes, with a third party tool. See for example: <https://github.com/josegonzalez/python-github-backup>. This would require a local server and someone with code-savvy to be in charge of regular backups.
 
+- **Can we have a curated TOC?***
+Yes. This can be make in R using the `ghql` package to access the GitHub API (v. 4).  We can create a dataframe of repos and their metadata and use that to build whatever we want. This can also be used to track things in a simple way.  A curated list woudl require pulling in the repo "Topics" as well.
+
+- ** When we "fork" or spinoff a project into a new project, do we need a proper "git fork" that preserves the history of the previous project, or do we just create a new empty repo with a related name?**
+
 ---
 
 # Drake Lab Project Policy - _**DRAFT**_
