@@ -46,9 +46,27 @@ No. Academic organizations and paid plans can have unlimited number of private r
 Yes, with a third party tool. See for example: <https://github.com/josegonzalez/python-github-backup>. This would require a local server and someone with code-savvy to be in charge of regular backups.
 
 - **Can we have a curated TOC?***
-Yes. This can be make in R using the `ghql` package to access the GitHub API (v. 4).  We can create a dataframe of repos and their metadata and use that to build whatever we want. This can also be used to track things in a simple way.  A curated list woudl require pulling in the repo "Topics" as well.
+Yes. This can be built in R using the `ghql` package to access the GitHub API (v. 4).  We can create a dataframe of repos and their metadata and use that to build whatever we want. This can also be used to track things in a simple way.  A curated list would require pulling in the repo "Topics" as well.
 
-- ** When we "fork" or spinoff a project into a new project, do we need a proper "git fork" that preserves the history of the previous project, or do we just create a new empty repo with a related name?**
+- **When we "fork" or spinoff a project into a new project, do we need a proper "git fork" that preserves the history of the previous project, or do we just create a new empty repo with a related name?**
+
+- **How do we handle grant requirement conflicts / lab conflicts / NDAs, etc.**  
+   - If, for example, it's a CDC project that you happen to be working on here, that's not a "Drake Lab Project" and need not be on drake lab GH.
+   - Proprietary data or other material can be stored outside the repo and referenced in the repo.
+   - If we do require that certain Drake Lab Project repositories can only be seen by certain lab members, that will require that we change the roll of all member of the DrakeLab and Project-Aero organizations to "member" from "owner". The default repository permissions for organization members would have to be set to "write" instead of "admin" or "owner", which would hamper some things. Any organization "owners" or members with "admin" privileges could still see everything, though.  In that case, maybe best practice would be to isolate protected data outside of DrakeLab Github.  
+   - This is unresolved, but there was some suggestion of moving to Members/Teams model with granular permissions. Tradeoff is ease of use vs robustness.
+
+- **What about non-sequential / parallel projects?**
+   - can be done with addenda to protocol  
+   - possibly have one top-level protocol/readme that points to protocols for different components of the project?
+   - Or, spin off project (it's reasonable to have multiple projects with same goal).
+- **What do we do with projects currently on google sites?**
+   - For now, only new projects need be put on github  
+   - Eventually, we could have an empty repo on github with only a readme that points to the google sites folder.  
+- **What do we do with projects already on the DrakeLab or Project-Aero github org?**  
+   - If they are private repositories, they should eventually be renamed according to the [naming conventions](#project-naming-conventions), and the full name entered in Description, and topics added.  
+
+
 
 ---
 
@@ -117,6 +135,7 @@ A **Project** has the following elements:
 
 - **topic tags (optional):** topic tags can be added on GitHub to help people search for your project. See [instructions](#add-optional-topic-tags)
 
+_**Note:** Other than the requirement that a README.md be present at the top level, there is no particular requirement as to the directory structure of the project._
 
 ## Project Repositories 
 
