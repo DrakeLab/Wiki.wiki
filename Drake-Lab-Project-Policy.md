@@ -135,7 +135,7 @@ Currently, these are:
 
 <https://help.github.com/articles/adding-a-file-to-a-repository/>
 
-**However, if your project involves and code,** you should create a git repository for your project, either in R Studio or on the command line.  The GitHub copy of the repository should be the "origin", and you should  push your changes from your local copy of the repository, where you do your work, to the GitHub copy.
+**However, if your project involves any code,** you should create a git repository for your project, either in R Studio or on the command line.  The GitHub copy of the repository should be the "origin", and you should  push your changes from your local copy of the repository, where you do your work, to the GitHub copy.
 
 ### When do I create the GitHub repository for the Project?
 
