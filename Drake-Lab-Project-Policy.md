@@ -31,8 +31,8 @@ Additional information on setting up a computation project can be found on [this
 
 - not all info public
 - git and non-git
-- some large datasets 
-	- git lfs or lon local storage.
+- some large datasets
+	- git lfs or non-local storage.
 - mix of public/private docs within one project
 	- answered by separating Product from Project.  Project is private, Product can be public.
 
@@ -149,7 +149,7 @@ A **project** is considered over when the product has been produced.
 
 Projects which continue after a product has been produced should be spun off or [forked](https://help.github.com/articles/fork-a-repo/) into a new project with a new intended product and a new (related) name. 
 
-Example: `drake-extinctionGeometry1` –> `drake-extinctionGeometry1`
+Example: `drake-extinctionGeometry1` –> `drake-extinctionGeometry2`
 
 For example, a second paper arising out of the same research should be part of a new project forked from the original project.
 
