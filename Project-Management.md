@@ -41,7 +41,34 @@ We typically use Git & GitHub in the Drake Lab. Good links to learn how to use G
 * A Visual Git Reference: ‘This page gives brief, visual reference for the most common
 commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
 
-![](https://nvie.com/img/git-model@2x.png)
+You can work with Git on Github.com, in RStudio, or on the command line.
+
+## Git Workflows for individual and collaborative projects
+
+Once you are familiar with the basic functioning of Git and Github, it's time to think about how to organize your workflow.  From a Git point of view, a workflow is a strategy for using [Branches](https://www.atlassian.com/git/tutorials/using-branches). How you use branches depends on the nature of the project. Here are some suggestions for simple individual and collaborative workflows that work for the sciences:
+
+### Individual Project
+
+The simplest project would use just one branch, called "master".  Each substantive change you make should be "committed" (i.e. a "commit" is created). This allows you to rewind your project to a previous state if needed.
+
+![](git1.png)
+
+A slightly more flexible workflow allows you to try new ideas in side branches before "merging" those new ideas back into the master branch:
+
+![](git2.png)
+
+In the workflow above, you can create new branches named appropriately for each new idea you want to try.  If the idea doesn't work, you can simple stop working in that branch and keep working int he master branch.  If the ide works, merge it back into the "master" branch, then continue working int he "master" branch.
+
+### Collaborative projects
+
+For a collaborative project, we suggest that each person's individual contribution be done in a separate branch with their name on it.  Treat your named branch like you would "master" in an individual project.  Make idea branches off your named branch, and merge them back into your named branch if they are successful.  When you reach endpoints, merge your named branch back into "master".  You can then keep working in your named branch if you have more to do, merging into master periodically. 
+ 
+![](git3.png)
+
+
+Our inspiration: a git workflow used in software development:
+
+https://nvie.com/img/git-model@2x.png
 
 # Communication & task management
 
