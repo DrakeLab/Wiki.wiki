@@ -51,20 +51,26 @@ Once you are familiar with the basic functioning of Git and Github, it's time to
 
 The simplest project would use just one branch, called "master".  Each substantive change you make should be "committed" (i.e. a "commit" is created). This allows you to rewind your project to a previous state if needed.
 
-![](git1.png)
+![](https://github.com/DrakeLab/Wiki/blob/master/images/git1.png)
 
-A slightly more flexible workflow allows you to try new ideas in side branches before "merging" those new ideas back into the master branch:
+A slightly more flexible workflow allows you to try new ideas in a side branch before "merging" those new ideas back into the master branch:
 
-![](git2.png)
+![](https://github.com/DrakeLab/Wiki/blob/master/images/git2.png)
 
-In the workflow above, you can create new branches named appropriately for each new idea you want to try.  If the idea doesn't work, you can simple stop working in that branch and keep working int he master branch.  If the ide works, merge it back into the "master" branch, then continue working int he "master" branch.
+Alternately, you can create new branches named appropriately for each new idea you want to try.  If the idea doesn't work, you can simple stop working in that branch and keep working in the master branch.  If the idea works, merge it back into the "master" branch, then continue working in the "master" branch.
+
+![](https://github.com/DrakeLab/Wiki/blob/master/images/git3.png)
+
 
 ### Collaborative projects
 
 For a collaborative project, we suggest that each person's individual contribution be done in a separate branch with their name on it.  Treat your named branch like you would "master" in an individual project.  Make idea branches off your named branch, and merge them back into your named branch if they are successful.  When you reach endpoints, merge your named branch back into "master".  You can then keep working in your named branch if you have more to do, merging into master periodically. 
  
-![](git3.png)
+![](https://github.com/DrakeLab/Wiki/blob/master/images/git4.png)
 
+Bon voyage!
+
+![](https://github.com/DrakeLab/Wiki/blob/master/images/git5.png)
 
 Our inspiration: a git workflow used in software development:
 
