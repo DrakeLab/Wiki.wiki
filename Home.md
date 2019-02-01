@@ -42,7 +42,7 @@ Come here to learn about how to manage data from different sources, including ho
 
 ## Coding Conventions
 
-This covers our lab's approach to syntax and code review. 
+This section is incomplete and under construction. It currently suggests using google style guide and asking for internal code review during computational lab projects. There is an empty section on code profiling that may be useful for people to know about. 
 
 * [Conventions](Coding-conventions)
 
@@ -58,4 +58,3 @@ Come here for general guidelines for designing figures, from layout to the R cod
 Come here to learn about the tools commonly used in the lab to write manuscripts and other documents. There are also several links to lab specific info on writing content.
 
 * [Writing the manuscript](Writing-the-Manuscript)
-
