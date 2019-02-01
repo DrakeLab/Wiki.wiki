@@ -19,11 +19,11 @@ This section provides a brief introduction to high performance computing (HPC) r
 - [Installing and removing software on the high-memory machines](Package-management)
 - [Tips for tear-free HPC](Tear-free)
 
-## [Software - Robbie](Software)
+## Software - Robbie
 
 Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
 
-[Software](https://github.com/DrakeLab/Wiki/wiki/Software)
+* [Software](Software)
 
 ## Project management - Paige
 
