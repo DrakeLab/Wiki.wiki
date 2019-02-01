@@ -29,7 +29,7 @@ Come here to learn how to install and get started using software for tasks commo
 
 Come here when beginning a new project for steps to set up folder directory structure, ease electronic collaboration, and setting up version control, a system for managing projects over time.
 
-[Project Management](Project-Management)
+* [Project Management](Project-Management)
 
 <img width="200" src="https://imgs.xkcd.com/comics/git.png">
 <img width="200" src="https://imgs.xkcd.com/comics/git_commit.png">
@@ -38,21 +38,21 @@ Come here when beginning a new project for steps to set up folder directory stru
 
 Come here to learn about how to manage data from different sources, including how and where to store data in the Drake lab. This also includes information on making data manipulation reproducible through the use of scripts, especially in R.
 
-[Data Management](Data-Management)
+* [Data Management](Data-Management)
 
 ## Coding Conventions
 
 This covers our lab's approach to syntax and code review. (maybe a list of packages and contact people for each)
 
-## [Data Visualization Practices](Data-Visualization-Practices) - Michelle and Eric
+## Data Visualization Practices - Michelle and Eric
 Come here for general guidelines for designing figures, from layout to the R code to file formats.
 
-[Data Visualization Practices](Data-Visualization-Practices)
+* [Data Visualization Practices](Data-Visualization-Practices)
 
 
-## [Writing the manuscript](Writing-the-Manuscript) - Robbie and Michelle
+## Writing the manuscript - Robbie and Michelle
 
 Come here to learn about the tools commonly used in the lab to write manuscripts and other documents. There are also several links to lab specific info on writing content.
 
-[Writing the manuscript](https://github.com/DrakeLab/Wiki/wiki/Writing-the-Manuscript)
+* [Writing the manuscript](Writing-the-Manuscript)
 
