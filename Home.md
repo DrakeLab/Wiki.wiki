@@ -24,6 +24,7 @@ This section provides a brief introduction to high performance computing (HPC) r
 Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
 
 * [Software](Software)
+* [List-of-packages]
 
 ## Project management 
 
