@@ -42,7 +42,9 @@ Come here to learn about how to manage data from different sources, including ho
 
 ## Coding Conventions
 
-This covers our lab's approach to syntax and code review. (maybe a list of packages and contact people for each)
+This covers our lab's approach to syntax and code review. 
+
+* [Conventions](Coding-conventions)
 
 ## Data Visualization Practices  
 
