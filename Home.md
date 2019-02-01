@@ -3,12 +3,6 @@ To request edits to this page, open an issue, and tag @e3bo
 ***
 Welcome to the Drake Lab Wiki!
 
-A guide to editing the wiki is [here](https://guides.github.com/features/wikis/#creating-your-wiki) and additional details are given in [these pages](https://help.github.com/categories/wiki/).
-
-This wiki is currently under heavy construction. The goal is to develop a handy guide, especially for newcomers, to the software tools and computational tactics that are useful for accomplishing work in the Drake lab.
-
-I've copied top-level headings from the outline in the [google doc](https://docs.google.com/a/drakeresearchlab.com/document/d/1IC58rWe47eMT3ySWaSazYgBLSKmvMfzFhQcmPFV_g_E/edit?usp=sharing), which include names of assigned writers. Assigned writers should feel free to start filling in subsections with subheadings and paragraphs, possibly as new wiki pages.
-
 If you don't find the answer to the question you have, please submit an issue [here](https://github.com/DrakeLab/Wiki/issues/new/choose).
 
 ## The Drake Lab Philosophy to Doing Science
