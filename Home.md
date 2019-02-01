@@ -1,7 +1,7 @@
 Page Editor: [@e3bo](https://github.com/e3bo)  
 To request edits to this page, open an issue, and tag @e3bo
 ***
-Welcome to the Drake Lab Wiki!
+## Welcome to the Drake Lab Wiki!
 
 If you don't find the answer to the question you have, please submit an issue [here](https://github.com/DrakeLab/Wiki/issues/new/choose).
 
@@ -20,11 +20,13 @@ This section provides a brief introduction to high performance computing (HPC) r
 - [Tips for tear-free HPC](Tear-free)
 
 ## [Software - Robbie](Software)
+
 Come here to learn how to install and get started using software for tasks commonly done in the Drake Lab.
 
 [Software](https://github.com/DrakeLab/Wiki/wiki/Software)
 
 ## Project management - Paige
+
 Come here when beginning a new project for steps to set up folder directory structure, ease electronic collaboration, and setting up version control, a system for managing projects over time.
 
 [Project Management](Project-Management)
