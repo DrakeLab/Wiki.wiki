@@ -25,9 +25,9 @@ RStudio is an open source integrated development environment for R. Though you c
 
 Install RStudio [HERE](https://www.rstudio.com/products/rstudio/download/) 
 
-### [Useful R Packages](R-Packages)
+### [Useful R Packages](List-of-packages)
 
-Packages are extensions to the core R language. We maintain a list of packages that we have found useful in the Drake Lab [here](https://github.com/DrakeLab/Wiki/wiki/R-Packages).
+Packages are extensions to the core R language. We maintain a list of packages that we have found useful in the Drake Lab [here](https://github.com/DrakeLab/Wiki/wiki/List-of-packages).
 
 ## MATLAB
 MATLAB is a proprietary programming language developed by MathWorks that allows matrix manipulations, plotting of functions and data, and implementation of algorithms. It is currently not used much in the Drake Lab due to its overlap in functionality to R. Some familiarity may be necessary to reproduce published analyses/simulations or for collaborations.
