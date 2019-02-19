@@ -55,6 +55,8 @@ After generating the keyfile, you may add it to `authorized_keys` in any number 
 
 If the computer that you want to connect from is not on UGA's campus, you will probably need to start a VPN session before you can connect to the Drake Lab computer. This is not difficult, but it does require a few minutes to set up. Instructions are available [here.](https://eits.uga.edu/access_and_security/infosec/tools/vpn/) In addition to the officially supported Cisco AnyConnect client, the open-source [OpenConnect client](https://www.infradead.org/openconnect/) has also been found to work on Linux.
 
+In some instances, users have needed to adjust their ssh command when using a computer off network. Specifically, sometimes you will need to specify the location of your key on your client computer and the use of `IdentitiesOnly`. This is most easily done by storing your ssh settings following the instructions on the [Tear free help page](Tear-free)
+
 # Administering an SSH server on a Linux system
 
 ## Installation
