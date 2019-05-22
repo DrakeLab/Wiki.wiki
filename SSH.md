@@ -75,6 +75,9 @@ Once a user has a public-private SSH key pair, to access the server the public k
      chmod 600 ~/.ssh/authorized_keys
      chmod 700 ~/.ssh
 
+Unfortunately, the public keys produced by Putty require a little reformatting before they are pasted into this file. The required format for the keys is given in the SSHD manual. In short, you must create a single line with three fields separated by a space. The first field is the key type, which should be one of the ones listed in the manual page Currently, valid keytypes are “ecdsa-sha2-nistp256”, “ecdsa-sha2-nistp384”, “ecdsa-sha2-nistp521”,
+     “ssh-ed25519”, “ssh-dss” or “ssh-rsa”. Note that for ECDSA keys the size of the key must be known to choose the correct type. The second field is the long alpha-numeric string in the Putty public key file, with all newlines removed. The final field is a comment, which is not used by the server. It is recommended to put the key owner's email here to help identify whose key it is, so that the correct line in `.ssh/authorized_keys` can be deleted when the owner leaves the lab, accidentally shares the matching private key, or the like. 
+
 ## Removing public keys
 
 If someone leaves the lab or otherwise has no need to access a computer remotely, it would be best to remove their public key from all `authorized_keys` files. There's no reason to needless increase the number of keys floating around that permit access to our lab's data and resources.
