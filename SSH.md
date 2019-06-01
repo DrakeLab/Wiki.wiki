@@ -1,8 +1,20 @@
 Page Editor: [@e3bo](https://github.com/e3bo)  
 To request edits to this page, open an issue, and tag @e3bo
 ***
+# Quick Reference
+
+1. If you don't already have SSH keys, generate a pair. On Mac and Linux, this can be done in a terminal by running `ssh-keygen` and pressing enter to accept the default setting, and selecting a password for the key. On Windows, you can install an application called putty and generate a key [as described here.](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter8.html#pubkey)
+
+2. Send your public key file to someone with admin access to the computer you want to connect to (using email, for example). Then ask them to create an account for you and place the SSH key in `~/.ssh/authorized_keys`.
+
+3. Connect to the computer using an SSH client, your username, and the computer's IP address. For example, on a Mac or Linux system, enter `ssh myusername@172.18.244.86` at a terminal to connect to one of the lab's high-memory systems. Windows user can enter that information into the appropriate fields in the putty application and click a button to connect. Note that for you to be able to connect from a computer that is not on UGA's computer network, your computer must be connect to UGA's virtual private network (VPN).
+
+
+# Introduction
 
 SSH stands for Secure Shell, a communication protocol. We typically use SSH to maintain remote sessions on high-performance computers from laptops and personal workstations connected by the network. Also, establishing an SSH connection is a first step in other common tasks such as transferring files between computers and connecting to an RStudio server.
+
+
 
 # Connecting to an SSH server
 
@@ -55,7 +67,7 @@ After generating the keyfile, you may add it to `authorized_keys` in any number 
 
 If the computer that you want to connect from is not on UGA's campus, you will probably need to start a VPN session before you can connect to the Drake Lab computer. This is not difficult, but it does require a few minutes to set up. Instructions are available [here.](https://eits.uga.edu/access_and_security/infosec/tools/vpn/) In addition to the officially supported Cisco AnyConnect client, the open-source [OpenConnect client](https://www.infradead.org/openconnect/) has also been found to work on Linux.
 
-In some instances, users have needed to adjust their ssh command when using a computer off network. Specifically, sometimes you will need to specify the location of your key on your client computer and the use of `IdentitiesOnly`. This is most easily done by storing your ssh settings following the instructions on the [Tear free help page](Tear-free)
+In some instances, users have needed to adjust their ssh command when using a computer off of the network. Specifically, sometimes you will need to specify the location of your key on your client computer and the use of `IdentitiesOnly`. This is most easily done by storing your ssh settings following the instructions on the [Tear free help page](Tear-free)
 
 # Administering an SSH server on a Linux system
 
