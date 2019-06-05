@@ -7,7 +7,7 @@ To request edits to this page, open an issue, and tag @e3bo
 
 2. Send your public key file to someone with admin access to the computer you want to connect to (using email, for example). Then ask them to create an account for you and place the SSH key in `~/.ssh/authorized_keys`.
 
-3. Connect to the computer using an SSH client, your username, and the computer's IP address. For example, on a Mac or Linux system, enter `ssh myusername@172.18.244.86` at a terminal to connect to one of the lab's high-memory systems. Windows user can enter that information into the appropriate fields in the putty application and click a button to connect. Note that for you to be able to connect from a computer that is not on UGA's computer network, your computer must be connect to UGA's virtual private network (VPN).
+3. Connect to the computer using an SSH client, your username, and the computer's IP address. For example, on a Mac or Linux system, enter `ssh myusername@172.18.244.86` at a terminal to connect to one of the lab's high-memory systems. Windows user can enter that information into the appropriate fields in the putty application and click a button to connect. Note that for you to be able to connect from a computer that is not on UGA's computer network, your computer must be connected to UGA's virtual private network (VPN).
 
 
 # Introduction
