@@ -3,7 +3,7 @@ To request edits to this page, open an issue, and tag @e3bo
 ***
 # Quick Reference
 
-1. If you don't already have SSH keys, generate a pair. On Mac and Linux, this can be done in a terminal by running `ssh-keygen`, pressing enter a few times to accept the default setting, and selecting a password for the key (you won't see the password as you type as a protection against shoulder surfing). On Windows, you can install an application called putty and generate a key [as described here.](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter8.html#pubkey)
+1. If you don't already have SSH keys, generate a pair. On Mac and Linux, this can be done in a terminal by running `ssh-keygen`, pressing enter a few times to accept the default setting, and selecting a password for the key (you won't see the password as you type as a protection against shoulder surfing). On Windows, you can install an application called putty and generate a key [as described here.](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter8.html#pubkey). Apparently, there is also an ssh program available on Windows 10 that you can use which works very much like the Mac and Linux ones.
 
 2. Send your public key file to someone with admin access to the computer you want to connect to (using email, for example). Then ask them to create an account for you and place the SSH key in `~/.ssh/authorized_keys`.
 
