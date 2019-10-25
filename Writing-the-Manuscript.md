@@ -36,4 +36,4 @@ Because research is collaborative now, it is best to use a text editing software
 * LaTeX cover letter template: [zipped folder of everything you need](https://github.com/DrakeLab/Wiki/files/1916986/CoverLetter.zip)
 * CARS method of introductions
 * Searchable phase book that might be useful when trying to structure information beyond comparisons.  http://www.phrasebank.manchester.ac.uk/ 
-* [Writing tips from Pulitzer prizewinner Cormac McCarthy](https://github.com/DrakeLab/Wiki/blob/master/lab-docs/McCarthy writing tips.pdf)
+* [Writing tips from Pulitzer prizewinner Cormac McCarthy](`https://github.com/DrakeLab/Wiki/blob/master/lab-docs/McCarthy writing tips.pdf`)
