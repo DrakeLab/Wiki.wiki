@@ -66,7 +66,9 @@ The URL should look something like: `https://github.com/DrakeLab/surname-test`
 
 - "Clone" the repository using the following command:
 
-```git clone `https://github.com/DrakeLab/surname-test.git```
+```
+git clone "https://github.com/DrakeLab/surname-test.git"
+```
 
 Be sure to add the `.git` extension at the end of the URL. You should now have a copy of the repository as a folder on your computer. 
 
