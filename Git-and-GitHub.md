@@ -80,11 +80,11 @@ Proceed to [Project Management](Project-Management) for tips on how to organize 
 
 # Make some changes / additions
 
-Add or =modify files in your RStudio project.
+Add or modify files in your RStudio project.
 
 # First "commit"
 
-- In the `Git` tab, click the check boxes next to changed or new files you wish to add to the repository.  Be sure to add teh '`.gitignore` file the first time.
+- In the `Git` tab, click the check boxes next to changed or new files you wish to add to the repository.  Be sure to add the '`.gitignore` file the first time.
 - Click `commit`, enter a `Commit message` and press the `Commit` button.
 
 # Push
