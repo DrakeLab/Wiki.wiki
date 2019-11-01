@@ -59,3 +59,8 @@ Come here for general guidelines for designing figures, from layout to the R cod
 Come here to learn about the tools commonly used in the lab to write manuscripts and other documents. There are also several links to lab specific info on writing content.
 
 * [Writing the manuscript](Writing-the-Manuscript)
+
+## Lab Documents
+
+Folder of templates, example documents, guides etc.: 
+<https://github.com/DrakeLab/Wiki/tree/master/lab-docs>
