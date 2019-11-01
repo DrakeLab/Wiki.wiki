@@ -40,6 +40,7 @@ Come here when beginning a new project for steps to set up folder directory stru
 Come here to learn about how to manage data from different sources, including how and where to store data in the Drake lab. This also includes information on making data manipulation reproducible through the use of scripts, especially in R.
 
 * [Data Management](Data-Management)
+* [Data Manipulation](Data-Manipulation)
 
 ## Coding Conventions
 
