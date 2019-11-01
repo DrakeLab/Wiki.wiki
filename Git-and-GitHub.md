@@ -99,4 +99,4 @@ If exported figures are included in a git repository, the exported images should
 
 ## Managing large datasets in Git
 
-While git-LSF can also be used for large datasets, we recommend DVC for this purpose. Stay tuned for more info.
+While git-LSF can also be used for large datasets, we recommend [DVC](https://dvc.org/) for this purpose. Stay tuned for more info.
