@@ -10,67 +10,7 @@ Additional information on setting up a computation project can be found on [this
 
 ***
 
-# Drake Lab Project Policy discussion 
-
-### Needs/Goals :
-
-- backup
-- archive complete projects
-- manage open projects
-- track all projects in the lab
-- reproducibility
-- inspect all relevant docs including ones not part of workflow
-- navigable across projects
-	- naming convention. not folders
-- keep full curated history of project. deadends etc.
-- encourage use of tags. Not required. So need a tag system.
-- curated TOC
-- statement about IP. Dissertation owned by UGA. Licensed to student not other way round.
-
-### Constraints
-
-- not all info public
-- git and non-git
-- some large datasets
-	- git lfs or non-local storage.
-- mix of public/private docs within one project
-	- answered by separating Product from Project.  Project is private, Product can be public.
-
-
-### Questions
-
-- **Is there a limit on number of GitHub repos?**  
-No. Academic organizations and paid plans can have unlimited number of private repos.
-
-- **Can we mirror a whole GitHub organization locally as a backup solution?**  
-Yes, with a third party tool. See for example: <https://github.com/josegonzalez/python-github-backup>. This would require a local server and someone with code-savvy to be in charge of regular backups.
-
-- **Can we have a curated TOC?***
-Yes. This can be built in R using the `ghql` package to access the GitHub API (v. 4).  We can create a dataframe of repos and their metadata and use that to build whatever we want. This can also be used to track things in a simple way.  A curated list would require pulling in the repo "Topics" as well.
-
-- **When we "fork" or spinoff a project into a new project, do we need a proper "git fork" that preserves the history of the previous project, or do we just create a new empty repo with a related name?**
-
-- **How do we handle grant requirement conflicts / lab conflicts / NDAs, etc.**  
-   - If, for example, it's a CDC project that you happen to be working on here, that's not a "Drake Lab Project" and need not be on drake lab GH.
-   - Proprietary data or other material can be stored outside the repo and referenced in the repo.
-   - If we do require that certain Drake Lab Project repositories can only be seen by certain lab members, that will require that we change the roll of all member of the DrakeLab and Project-Aero organizations to "member" from "owner". The default repository permissions for organization members would have to be set to "write" instead of "admin" or "owner", which would hamper some things. Any organization "owners" or members with "admin" privileges could still see everything, though.  In that case, maybe best practice would be to isolate protected data outside of DrakeLab Github.  
-   - This is unresolved, but there was some suggestion of moving to Members/Teams model with granular permissions. Tradeoff is ease of use vs robustness.
-
-- **What about non-sequential / parallel projects?**
-   - can be done with addenda to protocol  
-   - possibly have one top-level protocol/readme that points to protocols for different components of the project?
-   - Or, spin off project (it's reasonable to have multiple projects with same goal).
-- **What do we do with projects currently on google sites?**
-   - For now, only new projects need be put on github  
-   - Eventually, we could have an empty repo on github with only a readme that points to the google sites folder.  
-- **What do we do with projects already on the DrakeLab or Project-Aero github org?**  
-   - If they are private repositories, they should eventually be renamed according to the [naming conventions](#project-naming-conventions), and the full name entered in Description, and topics added.  
-
-
-
----
-
-# Drake Lab Project Policy - _**DRAFT**_
+# Drake Lab Project Policy
 
 ## Definitions
 
@@ -148,6 +88,10 @@ Currently, these are:
 - Drake Lab: <https://github.com/DrakeLab>
 - Project AERO: <https://github.com/Project-Aero>
 
+If your work is under CEID:
+
+- CEID: <https://github.com/CEIDatUGA>
+
 ### Does it have to be a GIT Repository?
 
 **No, not exactly.** You don't have to use Git on your own computer to manage your project.  You can simply [create a repository](#Instructions-for-creating-a-gitHub-repository) online at <https://github.com/DrakeLab> or another Drake Lab GitHub organization, then manually upload project files to it using these instructions:
@@ -166,6 +110,8 @@ If you are not managing your project with Git, then you should at least create a
 
 A **project** is considered over when the product has been produced.
 
+### Spinoffs
+
 Projects which continue after a product has been produced should be spun off or [forked](https://help.github.com/articles/fork-a-repo/) into a new project with a new intended product and a new (related) name. 
 
 Example: `drake-extinctionGeometry1` –> `drake-extinctionGeometry2`
@@ -183,7 +129,37 @@ All new projects should be named using the following conventions.  Existing Drak
 | Individual Projects: | `surname-description` | `drake-extinctionGeometry1`<br>`evans-zika-vectors` |
 | Team Projects: | `projectname-description`<br>`drakelab-description` | `aero-spatialSimulation`<br>`drakelab-smallpox-eradication-visualization` |
 
-### Instructions for creating a GitHub Repository
+## FAQ 
+
+### How do we handle grant requirement conflicts / lab conflicts / NDAs, etc.
+  
+   - If, for example, it's a CDC project that you happen to be working on here, that's not a "Drake Lab Project" and need not be on drake lab GH.
+   - Proprietary data and sensitive material can be stored outside the repo and referenced in the repo.
+
+### What about non-sequential / parallel projects?
+
+   - Address with addenda to the protocol/readme within a single "project".  
+   - Or, use one top-level protocol/readme that points to protocols for different components of the project.
+   - Or, spin off project (it's reasonable to have multiple projects with same goal). Each project will have its own repository and related name:
+   	- `drake-extinctionGeometry1`
+   	- `drake-extinctionGeometry2`
+   - Or, establish a hierarchy of projects with hierarchical names:  
+	- `drake-masterProject`
+		- `drake-masterProject-subProj1`
+		- `drake-masterProject-subProj2`
+
+### What about projects currently on Google Sites?
+
+   - For active projects that live on Google sites or some other lab server, Take the time to create an empty repository GitHub with only a README that points to the google sites folder.
+   - For completed projects on Google sites, doing the above is optional for now. Eventually, we will try to establish pointer repositories for all past drake lab projects. This may take some time.
+   
+### What about projects already on the DrakeLab or Project-Aero GitHub organizations?
+
+   - If they are active projects and **private** repositories, they should eventually be renamed according to the [naming conventions](#project-naming-conventions), and the full name entered in Description, and topics added. If this is disruptive to your workflow, then it should at least be renamed once the project is done and before the repository is made public.
+   
+   - If the repository is already public, leave it as is. 
+
+# Instructions for creating a GitHub Repository
 
 - Log in to GitHub. 
 - Click on the "New" button. <img src="https://github.com/DrakeLab/Wiki/blob/master/images/newrepo.png" height="20" ></img>
@@ -214,3 +190,4 @@ After you have created your repository, you may add Topic Tags to help people se
 - malaria  
 - simulation  
 - _**need a curated list of tags**_
+
