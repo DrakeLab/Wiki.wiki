@@ -30,6 +30,7 @@ Come here to learn how to install and get started using software for tasks commo
 
 Come here when beginning a new project for steps to set up folder directory structure, ease electronic collaboration, and setting up version control, a system for managing projects over time.
 
+* [Drake Lab Project Policy](Drake-Lab-Project-Policy)
 * [Project Management](Project-Management)
 
 <img width="200" src="https://imgs.xkcd.com/comics/git.png">
