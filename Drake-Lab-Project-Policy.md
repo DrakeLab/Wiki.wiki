@@ -129,6 +129,10 @@ All new projects should be named using the following conventions.  Existing Drak
 | Individual Projects: | `surname-description` | `drake-extinctionGeometry1`<br>`evans-zika-vectors` |
 | Team Projects: | `projectname-description`<br>`drakelab-description` | `aero-spatialSimulation`<br>`drakelab-smallpox-eradication-visualization` |
 
+### Publishing
+
+The Drake Lab project repository should be considered the private, internal full record of the history of the project.  The **Product** is the public content and may be separate from the **Project** itself.  The project repository itself should usually remain private. The Product may be in the form of a paper, website, and/or permanent data and code archive on [Dryad](https://datadryad.org/) or similar. This product will typically contain some but not all of the content contained int he project repository, and will not contain the full git history.  The project repository should link to these final, external products.
+
 ## FAQ 
 
 ### How do we handle grant requirement conflicts / lab conflicts / NDAs, etc.
@@ -159,6 +163,18 @@ All new projects should be named using the following conventions.  Existing Drak
    
    - If the repository is already public, leave it as is. 
 
+### What if my Project is an R Package that needs to be a GitHub repository with a specific format and name?
+
+Separate the project from the product. Name the project according to the [naming conventions](#project-naming-conventions), and create a separate repository for the package. If all your work is done in the package repository, the project repository should at least contain a minimal README functioning as a protocol and pointing to the package repo.  That way, when the package is ready to go public, the package repo can simply be made public, or forked first then made public.  The full git history for the package should be preserved somewhere (in a private copy, or in the "project" repository) even if the public package repository is "cleaned up."
+
+### Who has access to the repository, who can change or delete it?
+
+Currently, anyone in Drake Lab can create, edit or delete any repository.  Currently, all Drake Lab members are "Owners" of the DrakeLab GitHub organization, with full admin privileges.
+
+We will soon be changing most people's permissions to "Member" from "Owner." The default repository permissions for organization Members will be set to "write" instead of "admin" or "owner", which will make things more secure and allow certain repositories to be viewable by only some lab members. A few people will continue to be "Owners" or Members with "admin" privileges, and these people (John, Andrea, one or two more) could still see everything.  
+
+**Any sensitive or proprietary data should be (and continue to be) isolated outside of the DrakeLab GitHub organization.**
+
 # Instructions for creating a GitHub Repository
 
 - Log in to GitHub. 
@@ -168,7 +184,7 @@ All new projects should be named using the following conventions.  Existing Drak
 - Enter the full project name as the Description.
 - Select `Private`
 - Leave `Initialize this repository with a README` unchecked if you will be add your **protocol** as `REAMDE.md` later.
-- Leave `Add .gitignore: None`  `Add a license` for now. You can add these later if you need them.  
+- Leave `Add .gitignore: None` and `Add a license: NONE` for now. You can add these later if you need them.  
 - click `Create Repository`
 
 > ![](https://github.com/DrakeLab/Wiki/blob/master/images/createrepo.png)
