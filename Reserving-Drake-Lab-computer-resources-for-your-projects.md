@@ -12,7 +12,7 @@ To schedule long jobs (see) on shared Drake Lab computers, please make sure no o
 - How many cores you need
 - The duration of time you will need 
 
-For example, Paige wants to use 24 cores of the post-doc/grad-student high memory machine for a job that she thinks will require around 10 days to finish, so she adds an event to the google calendar named  "Paige job on post-doc high memory machine using 24/32 cores" and set the dates from Dec 11 - Dec 20. 
+For example, Paige wants to use 24 cores of the post-doc/grad-student high memory machine for a job that she thinks will require around 10 days to finish, so she adds an event to the google calendar named  "Paige job on post-doc high memory machine using 24/32 cores" and sets the dates from Dec 11 - Dec 20. 
 
 **Note:** If a job is urgent, you can email the person with a reservation on the computer and ask them to pause their job. 
 
