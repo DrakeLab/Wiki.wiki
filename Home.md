@@ -18,6 +18,7 @@ This section provides a brief introduction to high performance computing (HPC) r
 - [Connecting to RStudio Server on the high-memory machines](RStudio-tunnel)
 - [Installing and removing software on the high-memory machines](Package-management)
 - [Tips for tear-free HPC](Tear-free)
+- [Reserving computer resources](Reserving-computer-resources)
 
 ## Software 
 
