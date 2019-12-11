@@ -5,7 +5,7 @@
 - Exceed 12 hours (no matter how many cores/memory is used)
 - Exceed 1 hour (if more than 10% of cores/memory are used) 
 
-To schedule long jobs (see) on shared Drake Lab computers, please make sure no one else is planning to use the computer during those days and then edit this [google calendar](https://calendar.google.com/calendar?cid=bjU0OGVkZWdmbTI0Mm5qcmU4M291aGJrbGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) with: 
+To schedule long jobs (see) on shared Drake Lab computers, please make sure there is available resources on that computer during those times and then edit this [google calendar](https://calendar.google.com/calendar?cid=bjU0OGVkZWdmbTI0Mm5qcmU4M291aGJrbGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) with: 
 
 - Your name
 - The computer you will use
@@ -16,4 +16,4 @@ For example, Paige wants to use 24 cores of the post-doc/grad-student high memor
 
 If a job is urgent, you can email the person with a reservation on the computer and ask them to pause their job. 
 
- 
+> Please email Paige (paigemiller554@gmail.com) for access to the google calendar.  
