@@ -1,1 +1,19 @@
-placeholder text for instructions 
+### Scheduling long jobs
+
+**Long jobs** are those that: 
+
+- Exceed 12 hours (no matter how many cores/memory is used)
+- Exceed 1 hour (if more than 10% of cores/memory are used) 
+
+To schedule long jobs (see) on shared Drake Lab computers, please make sure no one else is planning to use the computer during those days and then edit this google calendar with: 
+
+- Your name
+- The computer you will use
+- How many cores you need
+- The duration of time you will need 
+
+For example, Paige wants to use 24 cores of the post-doc/grad-student high memory machine for a job that she thinks will require around 10 days to finish, so she adds an event to the google calendar named  "Paige job on post-doc high memory machine using 24/32 cores" and set the dates from Dec 11 - Dec 20. 
+
+**Note:** If a job is urgent, you can email the person with a reservation on the computer and ask them to pause their job. 
+
+ 
