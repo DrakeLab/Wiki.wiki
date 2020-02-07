@@ -32,7 +32,7 @@ The computer in the conference room is not recommended for intensive jobs. It ru
 
 Windows users may connect to SSH servers using the venerable putty application, which is available for free download from the [developer's website.](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) The manual for putty is available [here.](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/) Currently, to connect to any Drake Lab computers, it is necessary to use SSH keys for authentication. [This page](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter8.html#pubkey) of the manual explains how to generate a key with putty. Regarding the choice of key type, any one that works with the SSH-2 protocol should be fine. Also please choose a strong passphrase for your key. If you will be using SSH frequently, you can avoid the need to type it in very often by using [pageant](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter9.html#pageant). Once you have a public key, [paste it in the appropriate place](#adding-public-keys) on the remote computer and you should be able to connect.
 
-[ExamplePuttySession](./putty-sceenshots/putty-session-shot.png)
+[ExamplePuttySession](./putty-screenshots/putty-session-shot.png)
 
 ## Connecting from a Mac or Linux system
 
