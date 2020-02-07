@@ -6,7 +6,7 @@
 
 # Example configuration for Windows using Putty
 
-The session and auth configurations must be the same as for a regular connection. Examples are available [here](SSH).
+The session and auth configurations must be the same as for a regular connection. Examples are available [here](Secure-shell-(SSH)#connecting-from-a-windows-computer).
 
 ![](./putty-screenshots/putty-add-port-forwarding-shot.png)
 
