@@ -12,3 +12,5 @@ The session and auth configurations must be the same as for a regular connection
 
 You must click the `Add` button to load the configuration. Then your screen should look like this:
 ![](./putty-screenshots/putty-add-port-forwarding-shot-2.png)
+
+Now when you click `Open` and establish the SSH connection, the tunnel should be in place.
