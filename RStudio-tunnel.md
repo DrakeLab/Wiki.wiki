@@ -10,5 +10,5 @@ The session and auth configurations must be the same as for a regular connection
 
 ![](./putty-screenshots/putty-add-port-forwarding-shot.png)
 
-You must click `Add` to load the configuration. Then your screen should look like this:
-![](./putty-screenshots/putty-add-port-forwarding-shot2.png)
+You must click the `Add` button to load the configuration. Then your screen should look like this:
+![](./putty-screenshots/putty-add-port-forwarding-shot-2.png)
