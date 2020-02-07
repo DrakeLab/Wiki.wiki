@@ -22,7 +22,7 @@ An SSH server is running on several of the shared computers in the Drake Lab. Th
 
 | UGA network hostname | Drake lab nickname | location | IP address    | SSH port |memory | # cores | CPU GHz | Graphics card |
 |---------------|-------------|----------|-------|---|---|---|---|---|
-|   OSE-WS191   |  Noisy Narwhal  | 141 (post doc office) | 172.18.244.86 | 22 | 188G | 32 | 2.1 | ATI Mobility Radeon HD 5430 |
+|   OSE-WS191   |  Noisy Narwhal  | 145 (small room off of lab 144) | 172.18.244.86 | 22 | 188G | 32 | 2.1 | ATI Mobility Radeon HD 5430 |
 |  OSE-WS148    | Silent Salamander  | 145 (small room off of lab 144) | 172.18.244.88 |9922 | 188G | 24 | 3.47 | ATI Mobility Radeon HD 5430 |
 | OSE-4094 | Mellow Muskrat  |  151A (Drake Lab conference room) |  172.18.244.94   | 22 | 3.8G | 2 | 0.8 | Intel  |
 
