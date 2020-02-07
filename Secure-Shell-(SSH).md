@@ -36,7 +36,7 @@ Example of putty session configuration for connecting to Silent Salamander:
 ![session tab screenshot](./putty-screenshots/putty-session-shot.png)
 
 You also need to configure Putty to use your private key:
-![auth tab screenshot](./putty-screenshots/!putty-use-key-shot.png)
+![auth tab screenshot](./putty-screenshots/putty-use-key-shot.png)
 
 ## Connecting from a Mac or Linux system
 
