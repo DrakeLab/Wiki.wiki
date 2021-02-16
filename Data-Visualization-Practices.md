@@ -5,7 +5,7 @@ To request edits to this page, open an issue, and tag @allopole
 
 These resources offer ways to visualize data to support your narrative and tell a story, but don't focus on using a specific type of software or coding language.
 
-- [Edward Tufte](https://www.edwardtufte.com/tufte/): Very minimalist approach to data visualization. Some of his books are on the lab bookshelft
+- [Edward Tufte](https://www.edwardtufte.com/tufte/): Very minimalist approach to data visualization. Some of his books are on the lab bookshelf
 
 - [Alberto Cairo](http://www.thefunctionalart.com/): He has two books, *The Functional Art* and *The Truthful Art*, that offer a lot of guidance on how to use data visualizations to tell a story. His [visualization wheel](https://www.researchgate.net/profile/Maurizio_Bocconcino/publication/321326283/figure/fig2/AS:565586897760256@1511857832021/The-visualization-wheel.png) can be especially helpful.
 
