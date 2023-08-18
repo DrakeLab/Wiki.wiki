@@ -21,7 +21,7 @@ If you are looking for more data sources, check out this list that Drake Lab mem
 
 # Setting up a neat project/folder directory
 
-A [good project layout](https://swcarpentry.github.io/r-novice-gapminder/02-project-intro/) will ultimately make your life easier:
+A [good project layout](https://carpentries-incubator.github.io/R-ecology-lesson-alternative/introduction-r-rstudio.html#organizing-your-project-directory) will ultimately make your life easier:
 
 * Ensures the integrity of data
 * Makes it simpler to share your code with someone else (a lab-mate, collaborator, or supervisor)
