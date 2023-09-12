@@ -1,6 +1,8 @@
-Page Editor: [@mvevans](https://github.com/mvevans)  
-To request edits to this page, open an issue, and tag @mvevans
+Page Editor: [@allopole](https://github.com/allopole)  
+To request edits to this page, open an [issue](https://github.com/DrakeLab/Wiki/issues/new/choose), and tag @allopole
 ***
+
+
 ## Reproducibility
 
 In an effort to make all of the research process as transparent and reproducible as possible, we try to integrate our code and results into our manuscript writing in an automated process.
