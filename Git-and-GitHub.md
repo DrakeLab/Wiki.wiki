@@ -1,4 +1,4 @@
-## Creating a GitHub Repository for your Drake Lab Project
+# Creating a GitHub Repository for your Drake Lab Project
 
 - Log in to GitHub. 
 - Click on the "New" button. <img src="https://github.com/DrakeLab/Wiki/blob/master/images/newrepo.png" height="20" ></img>
@@ -39,7 +39,6 @@ After you have created your repository, you may add Topic Tags to help people se
     Click `Enable version control interface for RStudio projects`
     You can ignore the part about RSA keys and SSH.
 
-
 # If you've never used Git before on the computer you are working on, configure git:
 
 Open the a terminal on your computer and run the following 2 commands (you can paste them into the terminal):
@@ -55,14 +54,44 @@ On a Mac, you can have Keychain remember your github password by running the fol
 git config --global credential.helper osxkeychain
 ```
  
-# If you
+# If you have not set up a Personal Access Token (PAT) on GitHub, create one:
+
+The password that you use to login to GitHub’s website is NOT an acceptable credential when interacting with a repository via git/Rstudio (clone, push, pull, etc.). This was possible in the past, but now a PAT is required in place of a password for any git operations.
+
+You have 2 options for creating a PAT. 
+1. Go to https://github.com/settings/tokens and click “Generate token”.
+
+2. From R, do: 
+     `usethis::create_github_token()`
+
+`create_github_token()` will take you to the same Github token generation page. 
+
+PATs are like passwords, but are limited in scope. When creating a PAT on GitHub, you will be asked to select "scopes." Recommended scopes to select in GitHub are “repo”, “user”, and “workflow”. Recommended scopes will be pre-selected if you used create_github_token().
+
+Click “Generate token”.
+
+Copy the generated PAT to your clipboard. Or leave that browser window open and available for a little while, so you can come back to copy the PAT.
+
+Provide this PAT in place of a password next time git or Rstudio for your GitHub password. Even though you are asked for a "password," you MUST provide the PAT in place of the password. 
+
+You may also store your PAT so R/Rstudio remembers it. In R, call `gitcreds::gitcreds_set()` to get a prompt where you can paste your PAT:
+
+     > gitcreds::gitcreds_set()
+     
+     ? Enter password or token: ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+     -> Adding new credentials...
+     -> Removing credentials from cache...
+     -> Done.
 
 # Set up an RStudio project for your Drake Lab Project and link it to the GitHub Repository
 
-- Navigate to the home page of your GitHub repository
-- Click the `Clone or download` button and copy the URL, or copy the URL from the browser's address bar.  
-The URL should look something like: `https://github.com/DrakeLab/surname-test`
-- Open a terminal on your computer. In the terminal, change directories to the directory you want your project to be. (You'll be creating a brand new copy of your project there.) 
+Navigate to the home page of your GitHub repository
+
+Click the `<>Code` button, then `HTTPS`, and copy the URL (or copy the URL from the browser's address bar and add `.git`).  
+The URL should look something like: `https://github.com/DrakeLab/surname-test.git`
+Now, do one of the following: 
+
+1. Open a terminal on your computer. In the terminal, change directories to the directory you want your project to be. (You'll be creating a brand new copy of your project there.) 
 
 ```cd path/to/directory```
 
@@ -72,11 +101,20 @@ The URL should look something like: `https://github.com/DrakeLab/surname-test`
 git clone "https://github.com/DrakeLab/surname-test.git"
 ```
 
-Be sure to add the `.git` extension at the end of the URL. You should now have a copy of the repository as a folder on your computer. 
+Be sure to include the `.git` extension at the end of the URL. You should now have a copy of the repository as a folder on your computer. 
 
 - In RStudio, `File > New Project...` 
 - Choose `Existing Directory`  
 - Browse to find the folder you just created, and click `Create Project`
+
+2. Clone the rpo from within RStudio: 
+
+- In RStudio `File > New Project...`  
+- Choose `Version Control`  
+- Choose `Git`  
+- Paste the URL into the `Repository URL` box: `https://github.com/DrakeLab/surname-test.git` 
+- You may change the project directory name and directory location or leave the defaults.  
+- click `Create Project` 
 
 # Get Working 
 
