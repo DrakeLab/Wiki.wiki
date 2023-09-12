@@ -41,7 +41,7 @@ Understand the capabilities of version control and how it can help you in your e
 We typically use Git & GitHub in the Drake Lab. Good links to learn how to use Git are:
 * Git Immersion: ‘A guided tour that walks through the fundamentals of git, inspired by the premise that to know a thing is to do it.’: http://gitimmersion.com/
 * A Visual Git Reference: ‘This page gives brief, visual reference for the most common
-commands in git.’: http://marklodato.github.com/visual-git-guide/index-en.html
+commands in git.’: https://marklodato.github.io/visual-git-guide/index-en.html
 
 You can work with Git on Github.com, in RStudio, or on the command line.
 
