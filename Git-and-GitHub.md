@@ -62,7 +62,8 @@ You have 2 options for creating a PAT.
 1. Go to https://github.com/settings/tokens and click “Generate token”.
 
 2. From R, do: 
-     `usethis::create_github_token()`
+
+```usethis::create_github_token()```
 
 `create_github_token()` will take you to the same Github token generation page. 
 
