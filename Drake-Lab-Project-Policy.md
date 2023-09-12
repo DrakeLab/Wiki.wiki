@@ -1,5 +1,5 @@
 Page Editor: [@allopole](https://github.com/allopole)  
-To request edits to this page, open an issue, and tag @allopole
+To request edits to this page, open an [issue](https://github.com/DrakeLab/Wiki/issues/new/choose), and tag @allopole
 ***
 
 This page covers policy concerning naming, archiving and tracking of all projects done in Drake Lab. 
