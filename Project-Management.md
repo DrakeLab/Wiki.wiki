@@ -86,6 +86,4 @@ https://nvie.com/img/git-model@2x.png
 
 # More resources 
 
-Osborne JM, Bernabeu MO, Bruna M, Calderhead B, Cooper J, Dalchau N, et al. (2014)  
-``Ten Simple Rules for Effective Computational Research.'' *PLoS Comput Biol* 10(3): e1003506.  
-<https://doi.org/10.1371/journal.pcbi.1003506>
+Osborne JM, Bernabeu MO, Bruna M, Calderhead B, Cooper J, Dalchau N, et al. (2014) "Ten Simple Rules for Effective Computational Research." *PLoS Comput Biol* 10(3): e1003506. <https://doi.org/10.1371/journal.pcbi.1003506>
