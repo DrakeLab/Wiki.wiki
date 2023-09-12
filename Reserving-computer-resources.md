@@ -1,4 +1,4 @@
-> Please email Paige (paigemiller554@gmail.com) for access to the [computer reservation calendar](https://calendar.google.com/calendar?cid=bjU0OGVkZWdmbTI0Mm5qcmU4M291aGJrbGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).  
+> Please email Eric (emarty@uga.edu) for access to the [computer reservation calendar](https://calendar.google.com/calendar?cid=bjU0OGVkZWdmbTI0Mm5qcmU4M291aGJrbGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).  
 
 ### Scheduling long jobs on Drake Lab Computers
 
