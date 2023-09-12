@@ -1,6 +1,7 @@
-Page Editor: [@e3bo](https://github.com/e3bo)  
-To request edits to this page, open an issue, and tag @e3bo
+Page Editor: [@allopole](https://github.com/allopole)  
+To request edits to this page, open an [issue](https://github.com/DrakeLab/Wiki/issues/new/choose), and tag @allopole
 ***
+
 # Quick Reference
 
 1. If you don't already have SSH keys, generate a pair. On Mac and Linux, this can be done in a terminal by running `ssh-keygen`, pressing enter a few times to accept the default setting, and selecting a password for the key (you won't see the password as you type as a protection against shoulder surfing). On Windows, you can install an application called putty and generate a key [as described here.](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter8.html#pubkey) There is also an ssh program available on Windows 10 that you can use which works very much like the Mac and Linux ones.
