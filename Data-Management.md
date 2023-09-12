@@ -1,5 +1,5 @@
-Page Editor: [@paigemiller](https://github.com/paigemiller)  
-To request edits to this page, open an issue, and tag @paigemiller
+Page Editor: [@allopole](https://github.com/allopole)  
+To request edits to this page, open an issue, and tag @allopole
 ***
 
 ## Introduction to data management 
