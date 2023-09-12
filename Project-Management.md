@@ -82,8 +82,10 @@ https://nvie.com/img/git-model@2x.png
 
 * Email for anything you may want to be able to refer back to over a longer period of time 
 * Slack for more immediate communication about projects (mobile & desktop app) that may not be as important to refer back to over a longer period of time. Download available: https://slack.com
-* We would like to try Trello for task management. This app allows grouping and assigning tasks. It is possible to integrate Trello with slack. We will update this item if Drake Lab members successfully implement a task management system. 
+* We have not implemented or imposed a task management system for the lab. We have considered Trello for task management, but have not implemented it. The Trello app allows grouping and assigning tasks. It is possible to integrate Trello with slack. Other task management tools we have used successfully, either individually or within small groups, are [RTM (Remember the Milk)](https://www.rememberthemilk.com/), [GitHub Issues](https://github.com/features/issues), and [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects). GitHub Issues are always tied to a particular repository. Github Projects are fancy task lists accessible within a GitHub organization. RTM is useful for individual and small group task management, but the full featured version required a paid subscription.
 
 # More resources 
 
-* http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003506
+Osborne JM, Bernabeu MO, Bruna M, Calderhead B, Cooper J, Dalchau N, et al. (2014)  
+``Ten Simple Rules for Effective Computational Research.'' *PLoS Comput Biol* 10(3): e1003506.  
+<https://doi.org/10.1371/journal.pcbi.1003506>
