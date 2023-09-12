@@ -2,7 +2,7 @@
 
 - Log in to GitHub. 
 - Click on the "New" button. <img src="https://github.com/DrakeLab/Wiki/blob/master/images/newrepo.png" height="20" ></img>
-- Select `DrakeLab` or `project-aero` as the owner.
+- Select `DrakeLab` as the owner.
 - Enter a repository name following our [project naming conventions](Drake-Lab-Project-Policy#project-naming-conventions).
 - Enter the full project name as the Description.
 - Select `Private`
