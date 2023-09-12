@@ -1,6 +1,7 @@
 Page Editor: [@allopole](https://github.com/allopole)  
-To request edits to this page, open an issue, and tag @allopole
+To request edits to this page, open an [issue](https://github.com/DrakeLab/Wiki/issues/new/choose), and tag @allopole
 ***
+
 # General guidance for data visualization
 
 These resources offer ways to visualize data to support your narrative and tell a story, but don't focus on using a specific type of software or coding language.
