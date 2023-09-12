@@ -35,4 +35,4 @@ Published works should be archived in a public repository with a DOI. The associ
 Resources: 
 
 1. [Good Enough Practices in Scientific Computing](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510#sec004)
-2. [Tidy Data](http://r4ds.had.co.nz/tidy.html)
+2. [Tidy Data](https://r4ds.hadley.nz/data-tidy.html)
