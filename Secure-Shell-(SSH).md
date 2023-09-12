@@ -5,7 +5,7 @@ To request edits to this page, open an issue, and tag @e3bo
 
 1. If you don't already have SSH keys, generate a pair. On Mac and Linux, this can be done in a terminal by running `ssh-keygen`, pressing enter a few times to accept the default setting, and selecting a password for the key (you won't see the password as you type as a protection against shoulder surfing). On Windows, you can install an application called putty and generate a key [as described here.](https://the.earth.li/~sgtatham/putty/0.70/htmldoc/Chapter8.html#pubkey) There is also an ssh program available on Windows 10 that you can use which works very much like the Mac and Linux ones.
 
-2. If you have an account already and know how to add the key (there are some instructions on that below), you can put this key in place on the computer yourself. Otherwise, just send your public key file to someone with admin access to the computer you want to connect to (using email, for example). Those with admin access are: Eamon O'Dea ([ebodea@uga.edu](mailto:ebodea@uga.edu)) and Brian Perkins ([brianp@uga.edu](mailto:brianp@uga.edu)). Then ask them to create an account for you if necessary and place the SSH key in `~/.ssh/authorized_keys`.
+2. If you have an account already and know how to add the key (there are some instructions on that below), you can put this key in place on the computer yourself. Otherwise, just send your public key file to the system administrator for Odum School of Ecology, Tyler Ingram ([tyleri@uga.edu](mailto:tyleri@uga.edu)). Ask Tyler to create an account for you if necessary and place the SSH key in `~/.ssh/authorized_keys`.
 
 3. Connect to the computer using an SSH client, your username, and the computer's IP address. For example, on a Mac or Linux system, enter `ssh myusername@172.18.244.86` at a terminal to connect to one of the lab's high-memory systems. Windows user can enter that information into the appropriate fields in the putty application and click a button to connect. Note that for you to be able to connect from a computer that is not on UGA's computer network, your computer must be connected to UGA's virtual private network (VPN).
 
@@ -22,8 +22,8 @@ An SSH server is running on several of the shared computers in the Drake Lab. Th
 
 | UGA network hostname | Drake lab nickname | location | IP address    | SSH port |memory | # cores | CPU GHz | Graphics card |
 |---------------|-------------|----------|-------|---|---|---|---|---|
-|   OSE-WS191   |  Noisy Narwhal  | Drake Lab (back room) | 172.18.244.86 | 22 | 188G | 32 | 2.1 | ATI Mobility Radeon HD 5430 |
-|  OSE-WS148    | Silent Salamander  | Drake Lab (back room) | 172.18.244.88 |9922 | 188G | 24 | 3.47 | ATI Mobility Radeon HD 5430 |
+|   OSE-WS191   |  Noisy Narwhal  | Drake Lab 150 (back room) | 172.18.244.86 | 22 | 188G | 32 | 2.1 | ATI Mobility Radeon HD 5430 |
+|  OSE-WS148    | Silent Salamander  | Drake Lab 150 (back room) | 172.18.244.88 |9922 | 188G | 24 | 3.47 | ATI Mobility Radeon HD 5430 |
 | OSE-4094 | Mellow Muskrat  |  Drake Lab (conference room) |  172.18.244.94   | 22 | 3.8G | 2 | 0.8 | Intel  |
 
 The computer in the conference room is not recommended for intensive jobs. It runs a server so that files may be easily sent to it for viewing during meetings.
@@ -40,12 +40,12 @@ You also need to configure Putty to use your private key:
 
 ## Connecting from a Mac or Linux system
 
-Most Mac or Linux systems have an ssh client application installed, which has the name ``ssh``. Often the manual is also installed and may be consulted by typing ``man ssh`` in a terminal. Many manuals are available on websites like [this one](https://linux.die.net/man/). As is the case for many standard command-line applications, [the manual](https://linux.die.net/man/1/ssh) is extensive and contains a wealth of useful information. However, basic use of the application requires only the simple command to connect to another computer. Here's the command I use to connect to one of the high-memory systems:
+Most Mac or Linux systems have an ssh client application installed, which has the name ``ssh``. Often the manual is also installed and may be consulted by typing ``man ssh`` in a terminal. Many manuals are available on websites like [this one](https://linux.die.net/man/). As is the case for many standard command-line applications, [the manual](https://linux.die.net/man/1/ssh) is extensive and contains a wealth of useful information. However, basic use of the application requires only the simple command to connect to another computer. Here's the command to use to connect to one of the high-memory systems:
 
-     ssh -p 9922 ebodea@172.18.244.88
+     ssh -p 9922 username@172.18.244.88
 
-The '-p 9922' is required only because the computer with IP address 172.18.244.88 currently has its SSH server running on the non-standard port of 9922.
-After successfully running this in my terminal, I obtain output such as the following.
+The '-p 9922' is required only because the computer with IP address 172.18.244.88 currently has its SSH server running on the non-standard port of 9922. See the table above for a list of IP addresses and port numbers.
+After successfully running this in the terminal, you should obtain output such as the following.
 
      Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 3.13.0-129-generic x86_64)
 
@@ -55,9 +55,9 @@ After successfully running this in my terminal, I obtain output such as the foll
      35 updates are security updates.
 
      Last login: Mon Jun 11 09:03:23 2018 from 172.18.244.105
-     ebodea@OSE-WS148:~$ 
+     username@OSE-WS148:~$ 
 
-My cursor is then positioned at the prompt at the bottom and any commands I type there are run on the one of the computer OSE-WS148, and can thus make use of rather a lot of memory. In order for you to connect to  a computer in this way, one of your public SSH keys must be in the `authorized_keys` file of the user you which to connect as. If you do not have such a keyfile, you man easily generate one using [`ssh-keygen`](https://linux.die.net/man/1/ssh-keygen). Simply execute
+The cursor is then positioned at the prompt at the bottom and any commands typed there are run on the computer OSE-WS148, and can thus make use of rather a lot of memory. In order for you to connect to  a computer in this way, one of your public SSH keys must be in the `authorized_keys` file of the user you which to connect as. If you do not have such a keyfile, you man easily generate one using [`ssh-keygen`](https://linux.die.net/man/1/ssh-keygen). Simply execute
 
      ssh-keygen
 
