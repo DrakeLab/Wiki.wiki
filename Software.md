@@ -1,5 +1,5 @@
-Page Editor: [@rlrichards](https://github.com/rlrichards)  
-To request edits to this page, open an issue, and tag @rlrichards
+Page Editor: [@allopole](https://github.com/allopole)  
+To request edits to this page, open an [issue](https://github.com/DrakeLab/Wiki/issues/new/choose), and tag @allopole
 ***
 
 # Overview
