@@ -96,7 +96,9 @@ Now, do one of the following:
 
 1. Open a terminal on your computer. In the terminal, change directories to the directory you want your project to be. (You'll be creating a brand new copy of your project there.) 
 
-```cd path/to/directory```
+```
+cd path/to/directory
+```
 
 - "Clone" the repository using the following command:
 
@@ -110,7 +112,7 @@ Be sure to include the `.git` extension at the end of the URL. You should now ha
 - Choose `Existing Directory`  
 - Browse to find the folder you just created, and click `Create Project`
 
-2. Clone the rpo from within RStudio: 
+2. Clone the repository from within RStudio: 
 
 - In RStudio `File > New Project...`  
 - Choose `Version Control`  
