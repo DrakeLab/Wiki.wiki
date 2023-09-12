@@ -40,7 +40,7 @@ After you have created your repository, you may add Topic Tags to help people se
     You can ignore the part about RSA keys and SSH.
 
 
-# If you've never used Git before, configure git:
+# If you've never used Git before on the computer you are working on, configure git:
 
 Open the a terminal on your computer and run the following 2 commands (you can paste them into the terminal):
  
@@ -55,6 +55,8 @@ On a Mac, you can have Keychain remember your github password by running the fol
 git config --global credential.helper osxkeychain
 ```
  
+# If you
+
 # Set up an RStudio project for your Drake Lab Project and link it to the GitHub Repository
 
 - Navigate to the home page of your GitHub repository
