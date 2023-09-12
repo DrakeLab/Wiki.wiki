@@ -49,7 +49,7 @@ Many special purpose R packages exist, too numerous to list comprehensively here
 
 See our [List-of-packages](List-of-packages) for more.
 
-There are lots of topical lists, such as [Awesome R](https://awesome-r.com/), [CRAN Graphics Task View](https://cran.r-project.org/web/views/Graphics.html), and other [CRAN Task Views](https://cran.r-project.org/web/views/).
+There are lots of topical lists, such as https://github.com/uhub/awesome-r, and [CRAN Task Views](https://cran.r-project.org/web/views/).
 
 ## Interactive visualizations
 
