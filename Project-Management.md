@@ -14,9 +14,9 @@ Once you have a computational project in mind, you will be asked to write a mode
 
 If you are looking for more data sources, check out this list that Drake Lab members have found useful in the past: 
 
-* Ecology and Environmental Science Databases: http://libguides.adelaide.edu.au/ecology/databases
-* Project Tycho -- take note of how clean specific data are (in the past, we've noticed some oddities with cumulative/incidence data, missing data, wrong data)
-* CDC Influenza Data
+<!--* Ecology and Environmental Science Databases: http://libguides.adelaide.edu.au/ecology/databases-->
+* [Project Tycho](https://www.tycho.pitt.edu/) -- take note of how clean specific data are (in the past, we've noticed some oddities with cumulative/incidence data, missing data, wrong data)
+* CDC Influenza and COVID-19 Data
 * WHO
 
 # Setting up a neat project/folder directory
