@@ -11,7 +11,7 @@ R Markdown allows you both to save and execute code and to generate reports and 
 
 Check out [this helpful manual]() for more information. What resource do we want to link?
 
-Here's a good [cheat sheet](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf) as well.
+Here's a good [cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/rmarkdown-2.0.pdf) as well.
 
 
 ### Other text editing software
