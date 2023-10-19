@@ -26,6 +26,8 @@ An SSH server is running on several of the shared computers in the Drake Lab. Th
 |   OSE-WS191   |  Noisy Narwhal  | Drake Lab 150 (back room) | 172.18.244.86 | 22 | 188G | 32 | 2.1 | ATI Mobility Radeon HD 5430 |
 |  OSE-WS148    | Silent Salamander  | Drake Lab 150 (back room) | 172.18.244.88 |9922 | 188G | 24 | 3.47 | ATI Mobility Radeon HD 5430 |
 | OSE-4094 | Mellow Muskrat  |  Drake Lab (conference room) |  172.18.244.94   | 22 | 3.8G | 2 | 0.8 | Intel  |
+| OSE- | CEID High Memory Machine | CEID 108 | 172.18.246.243 | 22 | ?G | ? | ? | ? |
+| OSE- | CEID GPU Machine | CEID 108 | 172.18.247.135 | 22 | ?G | ? | ? | ? |
 
 The computer in the conference room is not recommended for intensive jobs. It runs a server so that files may be easily sent to it for viewing during meetings.
 
