@@ -4,7 +4,7 @@ To request edits to this page, open an [issue](https://github.com/DrakeLab/Wiki/
 ## Welcome to the Drake Lab Wiki!
 
 If you don't find the answer to the question you have, please submit an issue [here](https://github.com/DrakeLab/Wiki/issues/new/choose).
-New members of the lab should read my [Letter to A Junior Scientist](https://docs.google.com/document/d/1m7WH1l-Nzzol0AaZ54C2KqnpFTwdVmKb-sfNLXM3uQk/edit?usp=sharing).
+New members of the lab should read my [Letter to A New Scientist](https://docs.google.com/document/d/1m7WH1l-Nzzol0AaZ54C2KqnpFTwdVmKb-sfNLXM3uQk/edit?usp=sharing).
 
 ## The Drake Lab Philosophy to Doing Science
 
